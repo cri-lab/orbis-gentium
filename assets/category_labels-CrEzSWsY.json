@@ -9104,6 +9104,22 @@
    "No religous belief": "No religious belief"
   }
  },
+ "france/an_groupes_seats": {
+  "parliament_seats": {
+   "Droite Républicaine": "DR",
+   "Ensemble pour la République": "EPR",
+   "Gauche Démocrate et Républicaine": "GDR",
+   "Horizons & Indépendants": "HOR",
+   "La France insoumise - Nouveau Front Populaire": "LFI-NFP",
+   "Les Démocrates": "Dem",
+   "Libertés, Indépendants, Outre-mer et Territoires": "LIOT",
+   "Non inscrit": "NI",
+   "Rassemblement National": "RN",
+   "Socialistes et apparentés": "SOC",
+   "Union des droites pour la République": "UDR",
+   "Écologiste et Social": "EcoS"
+  }
+ },
  "france/insee_mayotte_rp2017": {
   "citizenship": {
    "Française": "French",
