@@ -2,23 +2,27 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/orbis-gentium/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#0b1118" />
     <!-- R7: Inter from Google Fonts; the UI falls back to the system sans-serif if it does not load. -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- R6: the relief tiles (basemap.ts, AWS Terrain Tiles) gate the first full map; open that connection while the
+         page loads instead of after the style (a cold TLS connection to S3 measured 0.3-0.5 s, swarm/perf.md).
+         crossorigin: MapLibre fetches tiles in CORS mode. -->
+    <link rel="preconnect" href="https://s3.amazonaws.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" />
-    <title>Orbis Gentium</title>
-    <script type="module" crossorigin src="/orbis-gentium/assets/main-DMvUBAWq.js"></script>
-    <link rel="modulepreload" crossorigin href="/orbis-gentium/assets/legend-D2rv1zc5.js">
-    <link rel="stylesheet" crossorigin href="/orbis-gentium/assets/main-Nzqnz5Df.css">
+    <title>Gentes</title>
+    <script type="module" crossorigin src="/assets/main-Di4IgEUs.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/support-BCU5bhpR.js">
+    <link rel="stylesheet" crossorigin href="/assets/main-DkRroZOU.css">
   </head>
   <body>
     <div id="map"></div>
     <header id="topbar"></header>
     <nav id="modes"></nav>
     <section id="legend-card"></section>
-    <aside id="detail" hidden></aside>
+    <aside id="detail" hidden></aside>
   </body>
 </html>
