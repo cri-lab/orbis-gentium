@@ -351,71 +351,144 @@
  },
  "armenia/cec_parliament1999_timeline": {
   "national_election": {
-   "ԻՆՔՆՈՐՈՇՈՒՄ ՄԻԱՎՈՐՈՒՄ (ԱԻՄ) ԵՎ ՀԱՅՐԵՆԻՔ- ՍՓՅՈՒՌՔ ՄԻՈՒԹՅՈՒՆ (ՀՍՄ) ԴԱՇԻՆՔ ԱԻՄ +": "ԱԻՄ"
+   "ԱԶԱՅԻՆ ԺՈՂՈՎՐԴԱԿԱՆ ՄԻՈՒԹՅՈՒՆ": "AZAYIN ZHOGHOVRDAKAN MIUTYUN",
+   "ԱԶԱՏ ՀԱՅՔ ԱՌԱՔԵԼՈՒԹՅՈՒՆ": "AZAT HAYK ARRAKELUTYUN",
+   "ԱԶԱՏՈՒԹՅՈՒՆ ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "AZATUTYUN KUSAKTSUTYUN",
+   "ԱԶԳԱՅԻՆ ՊԵՏՈՒԹՅՈՒՆ ՀԱՍԱՐԱԿԱԿԱՆ - ՔԱՂԱՔԱԿԱՆ ԿԱԶՄԱԿԵՐՊՈՒԹՅՈՒՆ": "AZGAYIN PETUTYUN HASARAKAKAN - KAGHAKAKAN KAZMAKERPUTYUN",
+   "ԱՌԱՔԵԼՈՒԹՅՈՒՆ": "ARRAKELUTYUN",
+   "ԱՐԺԱՆԱՊԱՏԻՎ ԱՊԱԳԱ": "ARZHANAPATIV APAGA",
+   "ԻՆՔՆՈՐՈՇՈՒՄ ՄԻԱՎՈՐՈՒՄ (ԱԻՄ) ԵՎ ՀԱՅՐԵՆԻՔ- ՍՓՅՈՒՌՔ ՄԻՈՒԹՅՈՒՆ (ՀՍՄ) ԴԱՇԻՆՔ ԱԻՄ +": "AIM",
+   "ԻՐԱՎՈՒՆՔ ԵՎ ՄԻԱԲԱՆՈՒԹՅՈՒՆ ԴԱՇԻՆՔ": "IRAVUNK YEV MIABANUTYUN DASHINK",
+   "ԿՈՄՈՒՆԻՍՏԱԿԱՆ ԵՎ ՍՈՑԻԱԼԱԿԱՆ ԿՈՒՍԱԿՑՈՒԹՅՈՒՆՆԵՐԻ ՄԻՈՒԹՅՈՒՆ ԴԱՇԻՆՔ": "KOMUNISTAKAN YEV SOTSIALAKAN KUSAKTSUTYUNNERI MIUTYUN DASHINK",
+   "ՀԱՅ ՅԵՂԱՓՈԽԱԿԱՆ ԴԱՇՆԱԿՑՈՒԹՅՈՒՆ": "HAY YEGHAPOKHAKAN DASHNAKTSUTYUN",
+   "ՀԱՅԱՍՏԱՆԻ ԴԵՄՈԿՐԱՏԱԿԱՆ ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "HAYASTANI DEMOKRATAKAN KUSAKTSUTYUN",
+   "ՀԱՅԱՍՏԱՆԻ ԵՐԻՏԱՍԱՐԴԱԿԱՆ ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "HAYASTANI YERITASARDAKAN KUSAKTSUTYUN",
+   "ՀԱՅԱՍՏԱՆԻ ԿՈՄՈՒՆԻՍՏԱԿԱՆ ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "HAYASTANI KOMUNISTAKAN KUSAKTSUTYUN",
+   "ՀԱՅԱՍՏԱՆԻ ՌԱՄԿԱՎԱՐ-ԱԶԱՏԱԿԱՆ ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "HAYASTANI RRAMKAVAR-AZATAKAN KUSAKTSUTYUN",
+   "ՀԱՅՈՑ ՀԱՄԱԶԳԱՅԻՆ ՇԱՐԺՈՒՄ": "HAYOTS HAMAZGAYIN SHARZHUM",
+   "ՀԱՅՐԵՆԻՔ ԴԱՇԻՆՔ": "HAYRENIK DASHINK",
+   "ՀԶՈՐ ՀԱՅՐԵՆԻՔ": "HZOR HAYRENIK",
+   "ՄԻԱՍՆՈՒԹՅՈՒՆ ԴԱՇԻՆՔ": "MIASNUTYUN DASHINK",
+   "ՇԱՄԻՐԱՄ": "SHAMIRAM",
+   "ՍՈՑԻԱԼԻՍՏԱԿԱՆ ՈՒԺԵՐԻ ՄԻՈՒԹՅՈՒՆ ԴԱՇԻՆՔ": "SOTSIALISTAKAN UZHERI MIUTYUN DASHINK",
+   "ՕՐԻՆԱՑ ԵՐԿԻՐ": "ORINATS YERKIR"
   }
  },
  "armenia/cec_parliament2026": {
   "national_election": {
-   "«ԱԶԳԱՅԻՆ-ԺՈՂՈՎՐԴԱՎԱՐԱԿԱՆ ԲԵՎԵՌ» ՀԱՄԱՀԱՅԿԱԿԱՆ ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "ԱԶԳԱՅԻՆ-ԺՈՂՈՎՐԴԱՎԱՐԱԿԱՆ ԲԵՎԵՌ",
-   "«ԲԱՐԳԱՎԱՃ ՀԱՅԱՍՏԱՆ» ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "ԲԱՐԳԱՎԱՃ ՀԱՅԱՍՏԱՆ",
-   "«ԲՈԼՈՐԻՆ ԴԵՄ ԵՄ» ԺՈՂՈՎՐԴԱՎԱՐԱԿԱՆ ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "ԲՈԼՈՐԻՆ ԴԵՄ ԵՄ",
-   "«ԺՈՂՈՎՐԴԱՎԱՐԱԿԱՆ ՀԱՄԱԽՄԲՈՒՄ» ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "ԺՈՂՈՎՐԴԱՎԱՐԱԿԱՆ ՀԱՄԱԽՄԲՈՒՄ",
-   "«ԼՈՒՍԱՎՈՐ ՀԱՅԱՍՏԱՆ» ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "ԼՈՒՍԱՎՈՐ ՀԱՅԱՍՏԱՆ",
-   "«ՀԱՅ ԱԶԳԱՅԻՆ ԿՈՆԳՐԵՍ» ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "ՀԱՅ ԱԶԳԱՅԻՆ ԿՈՆԳՐԵՍ",
-   "«ՀԱՅԱՍՏԱՆ» ԿՈՒՍԱԿՑՈՒԹՅՈՒՆՆԵՐԻ ԴԱՇԻՆՔ": "ՀԱՅԱՍՏԱՆ",
-   "«ՀԱՆՈՒՆ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ» ԺՈՂՈՎՐԴԱՎԱՐՈՒԹՅԱՆ ՊԱՇՏՊԱՆՆԵՐԻ ԴԱՇԻՆՔ ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "ՀԱՆՈՒՆ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ",
-   "«ՀԱՆՐԱՊԵՏՈՒԹՅՈՒՆ» ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "ՀԱՆՐԱՊԵՏՈՒԹՅՈՒՆ",
-   "«ՄԻԱՍՆՈՒԹՅԱՆ ԹԵՎԵՐ» ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "ՄԻԱՍՆՈՒԹՅԱՆ ԹԵՎԵՐ",
-   "«ՆՈՐ ՈՒԺ» ՌԵՖՈՐՄԻՍՏԱԿԱՆ ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "ՆՈՐ ՈՒԺ",
-   "«ՔԱՂԱՔԱՑԻԱԿԱՆ ՊԱՅՄԱՆԱԳԻՐ» ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "ՔԱՂԱՔԱՑԻԱԿԱՆ ՊԱՅՄԱՆԱԳԻՐ",
-   "«ՔՈՉԱՐԻ ԱԶԳԱՅԻՆ ՎԵՐԱԾՆՈՒՆԴ ԵՎ ԱԶԳԻ ԶԱՐԹՈՆՔ» ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "ՔՈՉԱՐԻ ԱԶԳԱՅԻՆ ՎԵՐԱԾՆՈՒՆԴ ԵՎ ԱԶԳԻ ԶԱՐԹՈՆՔ"
+   "«ԱԶԳԱՅԻՆ-ԺՈՂՈՎՐԴԱՎԱՐԱԿԱՆ ԲԵՎԵՌ» ՀԱՄԱՀԱՅԿԱԿԱՆ ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "AZGAYIN-ZHOGHOVRDAVARAKAN BEVERR",
+   "«ԲԱՐԳԱՎԱՃ ՀԱՅԱՍՏԱՆ» ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "BARGAVACH HAYASTAN",
+   "«ԲՈԼՈՐԻՆ ԴԵՄ ԵՄ» ԺՈՂՈՎՐԴԱՎԱՐԱԿԱՆ ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "BOLORIN DEM YEM",
+   "«ԺՈՂՈՎՐԴԱՎԱՐԱԿԱՆ ՀԱՄԱԽՄԲՈՒՄ» ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "ZHOGHOVRDAVARAKAN HAMAKHMBUM",
+   "«ԼՈՒՍԱՎՈՐ ՀԱՅԱՍՏԱՆ» ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "LUSAVOR HAYASTAN",
+   "«ՀԱՅ ԱԶԳԱՅԻՆ ԿՈՆԳՐԵՍ» ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "HAY AZGAYIN KONGRES",
+   "«ՀԱՅԱՍՏԱՆ» ԿՈՒՍԱԿՑՈՒԹՅՈՒՆՆԵՐԻ ԴԱՇԻՆՔ": "HAYASTAN",
+   "«ՀԱՆՈՒՆ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ» ԺՈՂՈՎՐԴԱՎԱՐՈՒԹՅԱՆ ՊԱՇՏՊԱՆՆԵՐԻ ԴԱՇԻՆՔ ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "HANUN HANRAPETUTYAN",
+   "«ՀԱՆՐԱՊԵՏՈՒԹՅՈՒՆ» ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "HANRAPETUTYUN",
+   "«ՄԻԱՍՆՈՒԹՅԱՆ ԹԵՎԵՐ» ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "MIASNUTYAN TEVER",
+   "«ՆՈՐ ՈՒԺ» ՌԵՖՈՐՄԻՍՏԱԿԱՆ ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "NOR UZH",
+   "«ՔԱՂԱՔԱՑԻԱԿԱՆ ՊԱՅՄԱՆԱԳԻՐ» ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "KAGHAKATSIAKAN PAYMANAGIR",
+   "«ՔՈՉԱՐԻ ԱԶԳԱՅԻՆ ՎԵՐԱԾՆՈՒՆԴ ԵՎ ԱԶԳԻ ԶԱՐԹՈՆՔ» ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "KOCHARI AZGAYIN VERATSNUND YEV AZGI ZARTONK",
+   "ԴԵՄՈԿՐԱՏԻԱ ՕՐԵՆՔ ԿԱՐԳԱՊԱՀՈՒԹՅՈՒՆ ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "DEMOKRATIA ORENK KARGAPAHUTYUN KUSAKTSUTYUN",
+   "ՀԱՅԱՍՏԱՆԻ ՇՆՈՐՀԱՊԵՏԱԿԱՆ ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "HAYASTANI SHNORHAPETAKAN KUSAKTSUTYUN",
+   "ՈՒԺԵՂ ՀԱՅԱՍՏԱՆ ԿՈՒՍԱԿՑՈՒԹՅՈՒՆՆԵՐԻ ԴԱՇԻՆՔ": "UZHEGH HAYASTAN",
+   "ՌԵՖՈՐՄԻՍՏՆԵՐԻ ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "RREFORMISTNERI KUSAKTSUTYUN",
+   "ՔՐԻՍՏՈՆԵԱ-ԺՈՂՈՎՐԴԱՎԱՐԱԿԱՆ ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "KRISTONEA-ZHOGHOVRDAVARAKAN KUSAKTSUTYUN"
   }
  },
  "armenia/cec_parliament2026_seats": {
   "parliament_seats": {
-   "«ՀԱՅԱՍՏԱՆ» ԿՈՒՍԱԿՑՈՒԹՅՈՒՆՆԵՐԻ ԴԱՇԻՆՔ": "ՀԱՅԱՍՏԱՆ",
-   "«ՔԱՂԱՔԱՑԻԱԿԱՆ ՊԱՅՄԱՆԱԳԻՐ» ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "ՔԱՂԱՔԱՑԻԱԿԱՆ ՊԱՅՄԱՆԱԳԻՐ"
+   "«ՀԱՅԱՍՏԱՆ» ԿՈՒՍԱԿՑՈՒԹՅՈՒՆՆԵՐԻ ԴԱՇԻՆՔ": "HAYASTAN",
+   "«ՔԱՂԱՔԱՑԻԱԿԱՆ ՊԱՅՄԱՆԱԳԻՐ» ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "KAGHAKATSIAKAN PAYMANAGIR",
+   "ՈՒԺԵՂ ՀԱՅԱՍՏԱՆ ԿՈՒՍԱԿՑՈՒԹՅՈՒՆՆԵՐԻ ԴԱՇԻՆՔ": "UZHEGH HAYASTAN"
   }
  },
  "armenia/government": {
   "head_of_government_party": {
-   "«ՔԱՂԱՔԱՑԻԱԿԱՆ ՊԱՅՄԱՆԱԳԻՐ» ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "ՔԱՂԱՔԱՑԻԱԿԱՆ ՊԱՅՄԱՆԱԳԻՐ"
+   "«ՔԱՂԱՔԱՑԻԱԿԱՆ ՊԱՅՄԱՆԱԳԻՐ» ԿՈՒՍԱԿՑՈՒԹՅՈՒՆ": "KAGHAKATSIAKAN PAYMANAGIR"
   }
  },
  "balgariya/cik_ns": {
   "national_election": {
-   "АЛИАНС ЗА ПРАВА И СВОБОДИ – АПС": "АПС",
-   "БСП – ОБЕДИНЕНА ЛЕВИЦА": "БСП",
-   "Движение за права и свободи - ДПС": "ДПС",
-   "КОАЛИЦИЯ ПРОДЪЛЖАВАМЕ ПРОМЯНАТА – ДЕМОКРАТИЧНА БЪЛГАРИЯ": "ПРОДЪЛЖАВАМЕ ПРОМЯНАТА – ДЕМОКРАТИЧНА БЪЛГАРИЯ",
-   "ПП ВЕЛИЧИЕ": "ВЕЛИЧИЕ",
-   "ПП ГЛАС НАРОДЕН": "ГЛАС НАРОДЕН",
-   "ПП ИМА ТАКЪВ НАРОД": "ИМА ТАКЪВ НАРОД",
-   "ПП МЕЧ": "МЕЧ",
-   "ПП НАРОДНА ПАРТИЯ ИСТИНАТА И САМО ИСТИНАТА": "НАРОДНА ПАРТИЯ ИСТИНАТА И САМО ИСТИНАТА",
-   "ПП НАЦИЯ": "НАЦИЯ",
-   "Партия на ЗЕЛЕНИТЕ": "на ЗЕЛЕНИТЕ"
+   "АЛИАНС ЗА ПРАВА И СВОБОДИ – АПС": "APS",
+   "АНТИКОРУПЦИОНЕН БЛОК": "ANTIKORUPTSIONEN BLOK",
+   "БСП – ОБЕДИНЕНА ЛЕВИЦА": "BSP",
+   "БЪЛГАРИЯ МОЖЕ": "BALGARIA MOZHE",
+   "ВЪЗРАЖДАНЕ": "VAZRAZHDANE",
+   "ГЕРБ-СДС": "GERB-SDS",
+   "Движение за права и свободи - ДПС": "DPS",
+   "Движение на непартийните кандидати": "Dvizhenie na nepartiynite kandidati",
+   "ИК Тодор Тодоров Батков -Тодор Тодоров Батков": "IK Todor Todorov Batkov -Todor Todorov Batkov",
+   "КОАЛИЦИЯ ПРОДЪЛЖАВАМЕ ПРОМЯНАТА – ДЕМОКРАТИЧНА БЪЛГАРИЯ": "PP-DB",
+   "КП ТРЕТИ МАРТ": "KP TRETI MART",
+   "МОЯ БЪЛГАРИЯ": "MOYA BALGARIA",
+   "НД НЕПОКОРНА БЪЛГАРИЯ": "ND NEPOKORNA BALGARIA",
+   "ПП ВЕЛИЧИЕ": "VELICHIE",
+   "ПП ГЛАС НАРОДЕН": "GLAS NARODEN",
+   "ПП ИМА ТАКЪВ НАРОД": "IMA TAKAV NAROD",
+   "ПП МЕЧ": "MECH",
+   "ПП НАРОДНА ПАРТИЯ ИСТИНАТА И САМО ИСТИНАТА": "NARODNA PARTIA ISTINATA I SAMO ISTINATA",
+   "ПП НАЦИЯ": "NATSIA",
+   "ПРОГРЕСИВНА БЪЛГАРИЯ": "PROGRESIVNA BALGARIA",
+   "ПРЯКА ДЕМОКРАЦИЯ": "PRYAKA DEMOKRATSIA",
+   "Партия на ЗЕЛЕНИТЕ": "Partia na ZELENITE",
+   "СИНЯ БЪЛГАРИЯ": "SINYA BALGARIA",
+   "СИЯНИЕ": "SIYANIE",
+   "Съпротива": "Saprotiva"
   }
  },
  "balgariya/cik_ns1997_timeline": {
   "national_election": {
-   "Български Бизнес Блок - БББ": "БББ",
-   "Български земеделски народен съюз - център (БЗНС - център)": "БЗНС",
-   "ДАР - Демократична алтернатива за републиката": "ДАР",
-   "Демократична левица - БСП, ПК \"Екогласност\"": "Екогласност",
-   "Коалиция \"Напред България\"": "Напред България",
-   "Обединени демократични сили - СДС, ДП, БЗНС, БСДП": "СДС",
-   "Обединение за национално спасение - БЗНС-Никола Петков, ДПС, Зелена партия, Партия на демократичния център, Нов избор, Федерация Царство България": "ДПС",
-   "Обединение на нацията - Движение на онеправданите, ПП \"ОН-ДО\"": "ОН-ДО",
-   "Партия на българските жени": "на българските жени",
-   "Съюз за демократично развитие - СДР": "СДР",
-   "Форум \"Преображение\"": "Преображение"
+   "Българска демократическа партия за европейски и световни щати": "Balgarska demokraticheska partia za evropeyski i svetovni shtati",
+   "Българска зелена федерация": "Balgarska zelena federatsia",
+   "Българска комунистическа партия": "Balgarska komunisticheska partia",
+   "Българска национална демократическа партия": "Balgarska natsionalna demokraticheska partia",
+   "Българска национална екологична партия - Велико Търново": "Balgarska natsionalna ekologichna partia - Veliko Tarnovo",
+   "Българска национално-радикална партия": "Balgarska natsionalno-radikalna partia",
+   "Българска отечествена партия - Национален съюз": "Balgarska otechestvena partia - Natsionalen sayuz",
+   "Българска партия либерали": "Balgarska partia liberali",
+   "Българска работническа социалистическа партия": "Balgarska rabotnicheska sotsialisticheska partia",
+   "Българска работническо-селска партия": "Balgarska rabotnichesko-selska partia",
+   "Българска революционна младежка партия": "Balgarska revolyutsionna mladezhka partia",
+   "Българска християнска коалиция": "Balgarska hristiyanska koalitsia",
+   "Български Бизнес Блок - БББ": "BBB",
+   "Български земеделски народен съюз - център (БЗНС - център)": "BZNS",
+   "Българско национално движение на вечния път": "Balgarsko natsionalno dvizhenie na vechnia pat",
+   "ДАР - Демократична алтернатива за републиката": "DAR",
+   "Демократическа лига": "Demokraticheska liga",
+   "Демократична левица - БСП, ПК \"Екогласност\"": "Ekoglasnost",
+   "Демократична партия на справедливостта в РБ": "Demokratichna partia na spravedlivostta v RB",
+   "Евролевица": "Evrolevitsa",
+   "Коалиция \"Напред България\"": "Napred Balgaria",
+   "Коронована демокрация": "Koronovana demokratsia",
+   "Либерален форум": "Liberalen forum",
+   "Народен патриотичен ляв фронт": "Naroden patriotichen lyav front",
+   "Независими": "Nezavisimi",
+   "Нова демокрация": "Nova demokratsia",
+   "Обединени демократични сили - СДС, ДП, БЗНС, БСДП": "SDS",
+   "Обединение за национално спасение - БЗНС-Никола Петков, ДПС, Зелена партия, Партия на демократичния център, Нов избор, Федерация Царство България": "DPS",
+   "Обединение за царя": "Obedinenie za tsarya",
+   "Обединение на нацията - Движение на онеправданите, ПП \"ОН-ДО\"": "ON-DO",
+   "Партия на българските жени": "Partia na balgarskite zheni",
+   "Свободна кооперативна партия": "Svobodna kooperativna partia",
+   "Съюз за демократично развитие - СДР": "SDR",
+   "Форум \"Преображение\"": "Preobrazhenie",
+   "Фронт на прогресивните сили в България": "Front na progresivnite sili v Balgaria",
+   "Християндемократичен съюз": "Hristiyandemokratichen sayuz"
   }
  },
  "balgariya/cik_ns_seats": {
   "parliament_seats": {
-   "Движение за права и свободи - ДПС": "ДПС",
-   "КОАЛИЦИЯ ПРОДЪЛЖАВАМЕ ПРОМЯНАТА – ДЕМОКРАТИЧНА БЪЛГАРИЯ": "ПРОДЪЛЖАВАМЕ ПРОМЯНАТА – ДЕМОКРАТИЧНА БЪЛГАРИЯ"
+   "ВЪЗРАЖДАНЕ": "VAZRAZHDANE",
+   "ГЕРБ-СДС": "GERB-SDS",
+   "Движение за права и свободи - ДПС": "DPS",
+   "КОАЛИЦИЯ ПРОДЪЛЖАВАМЕ ПРОМЯНАТА – ДЕМОКРАТИЧНА БЪЛГАРИЯ": "PP-DB",
+   "ПРОГРЕСИВНА БЪЛГАРИЯ": "PROGRESIVNA BALGARIA"
+  }
+ },
+ "balgariya/government": {
+  "head_of_government_party": {
+   "ПРОГРЕСИВНА БЪЛГАРИЯ": "PROGRESIVNA BALGARIA"
   }
  },
  "balgariya/nsi_census1992_timeline": {
@@ -632,7 +705,11 @@
  },
  "belarus/cec_house2024_seats": {
   "parliament_seats": {
-   "Белорусская партия «Белая Русь»": "Белая Русь"
+   "Белорусская партия «Белая Русь»": "Belaya Rus",
+   "Коммунистическая партия Беларуси": "Kommunisticheskaya partiya Belarusi",
+   "Либерально-демократическая партия Беларуси": "Liberalno-demokraticheskaya partiya Belarusi",
+   "Республиканская партия труда и справедливости": "Respublikanskaya partiya truda i spravedlivosti",
+   "беспартийный": "bespartiynyy"
   }
  },
  "belgique/language_laws1966": {
@@ -968,9 +1045,13 @@
    "SDA - STRANKA DEMOKRATSKE AKCIJE": "SDA",
    "SDP - SOCIJALDEMOKRATSKA PARTIJA BOSNE I HERCEGOVINE": "SDP",
    "ŽELJKO KOMŠIĆ - ZA GRAĐANSKU DRŽAVU - DF/GS": "DF/GS",
-   "ДРАШКО СТАНИВУКОВИЋ - ПОКРЕТ СИГУРНА СРПСКА (ПСС,ПДП,НПСП..)": "ПСС",
-   "САВЕЗ НЕЗАВИСНИХ СОЦИЈАЛДЕМОКРАТА - СНСД - МИЛОРАД ДОДИК": "СНСД",
-   "СОЦИЈАЛИСТИЧКА ПАРТИЈА ПЕТАР ЂОКИЋ - ДЕМОС": "ДЕМОС"
+   "ДНС-НПС БАЊАЦ-НЕШИЋ": "DNS-NPS BANJAC-NEŠIĆ",
+   "ДРАШКО СТАНИВУКОВИЋ - ПОКРЕТ СИГУРНА СРПСКА (ПСС,ПДП,НПСП..)": "PSS",
+   "ЗА ПРАВДУ И РЕД - ЛИСТА НЕБОЈШЕ ВУКАНОВИЋА": "ZA PRAVDU I RED - LISTA NEBOJŠE VUKANOVIĆA",
+   "САВЕЗ НЕЗАВИСНИХ СОЦИЈАЛДЕМОКРАТА - СНСД - МИЛОРАД ДОДИК": "SNSD",
+   "СОЦИЈАЛИСТИЧКА ПАРТИЈА ПЕТАР ЂОКИЋ - ДЕМОС": "DEMOS",
+   "СРПСКА ДЕМОКРАТСКА СТРАНКА - ВОЉА НАРОДА": "SRPSKA DEMOKRATSKA STRANKA - VOLJA NARODA",
+   "УЈЕДИЊЕНА СРПСКА": "UJEDINJENA SRPSKA"
   }
  },
  "bih/fzs_census1991_timeline": {
@@ -2396,7 +2477,8 @@
    "Albanski forum - Nik Gjeloshaj \"BESA za Evropski Razvoj\" Forumi shqiptar - Nik Gjeloshaj \"BESA për Zhvillim Evropian\"": "Albanski forum - Nik Gjeloshaj \"BESA za Evropski Razvoj\" Forumi shqiptar - Nik Gjeloshaj \"BESA për Zhvillim Evropian",
    "HGI – Na pravoj strani svijeta": "HGI",
    "SNP - DEMOS - ZA TEBE.": "SNP",
-   "ZAJEDNO! Za budućnost koja ti pripada - Danijel Živković (DPS, SD, DUA, LP)": "DPS"
+   "ZAJEDNO! Za budućnost koja ti pripada - Danijel Živković (DPS, SD, DUA, LP)": "DPS",
+   "ЗА БУДУЋНОСТ ЦРНЕ ГОРЕ (НОВА СРПСКА ДЕМОКРАТИЈА, ДЕМОКРАТСКА НАРОДНА ПАРТИЈА ЦРНЕ ГОРЕ, РАДНИЧКА ПАРТИЈА)": "ZA BUDUĆNOST CRNE GORE (NOVA SRPSKA DEMOKRATIJA, DEMOKRATSKA NARODNA PARTIJA CRNE GORE, RADNIČKA PARTIJA)"
   }
  },
  "crna_gora/monstat_census1991_timeline": {
@@ -2864,35 +2946,114 @@
  },
  "cyprus/moi_parliament": {
   "national_election": {
-   "ΑΚΕΛ - ΑΡΙΣΤΕΡΑ - ΚΟΙΝΩΝΙΚΗ ΣΥΜΜΑΧΙΑ": "ΑΚΕΛ",
-   "ΑΚΡΟ - ΑΡΙΣΤΕΡΗ ΑΝΤΙΣΤΑΣΗ ΚΟΜΜΟΥΝΙΣΜΟΣ": "ΑΚΡΟ",
-   "ΑΛΜΑ - ΠΟΛΙΤΕΣ ΓΙΑ ΤΗΝ ΚΥΠΡΟ": "ΑΛΜΑ",
-   "ΔΗΜΟΚΡΑΤΙΚΟ ΕΘΝΙΚΟ ΚΙΝΗΜΑ (ΔΕΚ)": "ΔΕΚ",
-   "ΕΘΝΙΚΟ ΛΑΪΚΟ ΜΕΤΩΠΟ (Ε.ΛΑ.Μ.)": "Ε.ΛΑ.Μ."
+   "ΑΓΡΟΝΟΜΟΣ ΑΓΡΟΤΙΚΟ ΕΡΓΑΤΙΚΟ ΚΟΜΜΑ": "AGRONOMOS AGROTIKO ERGATIKO KOMMA",
+   "ΑΚΕΛ - ΑΡΙΣΤΕΡΑ - ΚΟΙΝΩΝΙΚΗ ΣΥΜΜΑΧΙΑ": "AKEL",
+   "ΑΚΡΟ - ΑΡΙΣΤΕΡΗ ΑΝΤΙΣΤΑΣΗ ΚΟΜΜΟΥΝΙΣΜΟΣ": "AKRO",
+   "ΑΛΜΑ - ΠΟΛΙΤΕΣ ΓΙΑ ΤΗΝ ΚΥΠΡΟ": "ALMA",
+   "ΑΜΕΣΗ ΔΗΜΟΚΡΑΤΙΑ ΚΥΠΡΟΥ": "AMESI DIMOKRATIA KYPROU",
+   "ΒΟΛΤ ΚΥΠΡΟΣ": "VOLT KYPROS",
+   "ΔΗΜΟΚΡΑΤΙΚΗ ΑΛΛΑΓΗ": "DIMOKRATIKI ALLAGI",
+   "ΔΗΜΟΚΡΑΤΙΚΗ ΠΑΡΑΤΑΞΗ - ΣΥΝ. ΔΗΜΟΚΡ. ΔΥΝΑΜΕΩΝ": "DIPA",
+   "ΔΗΜΟΚΡΑΤΙΚΟ ΕΘΝΙΚΟ ΚΙΝΗΜΑ (ΔΕΚ)": "DEK",
+   "ΔΗΜΟΚΡΑΤΙΚΟ ΚΟΜΜΑ": "DIMOKRATIKO KOMMA",
+   "ΔΗΜΟΚΡΑΤΙΚΟΣ ΣΥΝΑΓΕΡΜΟΣ": "DISY",
+   "ΕΔΕΚ ΣΟΣΙΑΛΙΣΤΙΚΟ ΚΟΜΜΑ": "EDEK",
+   "ΕΘΝΙΚΟ ΛΑΪΚΟ ΜΕΤΩΠΟ (Ε.ΛΑ.Μ.)": "E.LA.M.",
+   "ΕΝΕΡΓΟΙ ΠΟΛΙΤΕΣ - ΚΙΝ. ΕΝΩΜ. ΚΥΠΡΙΩΝ ΚΥΝΗΓΩΝ": "EP",
+   "ΕΥΣΤΡΑΤΙΟΥ ΑΝΔΡΕΑΣ": "EFSTRATIOU ANDREAS",
+   "ΚΑΤΣΙΗ ΙΦΙΓΕΝΕΙΑ": "KATSII IFIGENEIA",
+   "ΚΙΝΗΜΑ ΟΙΚΟΛΟΓΩΝ - ΣΥΝΕΡΓΑΣΙΑ ΠΟΛΙΤΩΝ": "KOP",
+   "ΛΑΪΚΟΣ ΑΓΩΝΑΣ ΕΛΕΥΘΕΡΙΑ": "LAIKOS AGONAS ELEFTHERIA",
+   "ΜΑΚΡΙΔΗΣ ΑΛΕΞΗΣ": "MAKRIDIS ALEXIS",
+   "ΜΑΥΡΟΜΜΑΤΗΣ ΚΩΝΣΤΑΝΤΙΝΟΣ": "MAVROMMATIS KONSTANTINOS",
+   "ΠΑΤΡΙΩΤΙΚΟ ΜΕΤΩΠΟ  <<ΛΑΚΕΔΑΙΜΟΝΙΟΙ>>": "PATRIOTIKO METOPO <<LAKEDAIMONIOI>>",
+   "ΡΟΤΣΙΔΗΣ ΧΡΙΣΤΑΚΗΣ": "ROTSIDIS CHRISTAKIS",
+   "ΣΑΒΒΑ ΚΥΡΙΑΚΟΣ": "SAVVA KYRIAKOS",
+   "ΣΗΚΟΥ ΠΑΝΩ": "SIKOU PANO",
+   "ΣΤΑΥΡΟΥ ΛΟΥΚΑΣ": "STAVROU LOUKAS",
+   "ΤΕΝΙΖΗΣ ΜΑΡΙΟΣ": "TENIZIS MARIOS",
+   "ΤΟ ΠΡΑΣΙΝΟ ΚΟΜΜΑ ΤΗΣ ΚΥΠΡΟΥ": "TO PRASINO KOMMA TIS KYPROU",
+   "ΧΡΙΣΤΟΔΟΥΛΟΥ ΧΡΙΣΤΟΔΟΥΛΟΣ": "CHRISTODOULOU CHRISTODOULOS"
   }
  },
  "cyprus/moi_parliament_seats": {
   "parliament_seats": {
-   "ΑΚΕΛ - ΑΡΙΣΤΕΡΑ - ΚΟΙΝΩΝΙΚΗ ΣΥΜΜΑΧΙΑ": "ΑΚΕΛ",
-   "ΑΛΜΑ - ΠΟΛΙΤΕΣ ΓΙΑ ΤΗΝ ΚΥΠΡΟ": "ΑΛΜΑ",
-   "ΕΘΝΙΚΟ ΛΑΪΚΟ ΜΕΤΩΠΟ (Ε.ΛΑ.Μ.)": "Ε.ΛΑ.Μ."
+   "ΑΚΕΛ - ΑΡΙΣΤΕΡΑ - ΚΟΙΝΩΝΙΚΗ ΣΥΜΜΑΧΙΑ": "AKEL",
+   "ΑΛΜΑ - ΠΟΛΙΤΕΣ ΓΙΑ ΤΗΝ ΚΥΠΡΟ": "ALMA",
+   "ΑΜΕΣΗ ΔΗΜΟΚΡΑΤΙΑ ΚΥΠΡΟΥ": "AMESI DIMOKRATIA KYPROU",
+   "ΔΗΜΟΚΡΑΤΙΚΟ ΚΟΜΜΑ": "DIMOKRATIKO KOMMA",
+   "ΔΗΜΟΚΡΑΤΙΚΟΣ ΣΥΝΑΓΕΡΜΟΣ": "DISY",
+   "ΕΘΝΙΚΟ ΛΑΪΚΟ ΜΕΤΩΠΟ (Ε.ΛΑ.Μ.)": "E.LA.M."
   }
  },
  "cyprus/moi_parliament_timeline": {
   "national_election": {
-   "ΑΚΕΛ (ΑΝΟΡΘΩΤΙΚΟ ΚΟΜΜΑ ΕΡΓΑΖΟΜΕΝΟΥ ΛΑΟΥ)": "ΑΚΕΛ",
-   "ΑΚΕΛ - ΑΡΙΣΤΕΡΑ ΝΕΕΣ ΔΥΝΑΜΕΙΣ": "ΑΚΕΛ",
-   "ΓΡΑΦΕΙΟ ΔΙΚΑΙΩΜΑΤΩΝ ΠΟΛΙΤΗ(ΛΑ.ΣΟ.Κ)": "ΛΑ.ΣΟ.Κ",
-   "ΔΗΜΟΚΡΑΤΙΚΟ ΚΟΜΜΑ (ΔΗ.ΚΟ)": "ΔΗ.ΚΟ",
-   "ΔΗΜΟΚΡΑΤΙΚΟΣ ΣΥΝΑΓΕΡΜΟΣ (ΔΗ.ΣΥ)": "ΔΗ.ΣΥ",
-   "ΕΘΝΙΚΟ ΛΑΪΚΟ ΜΕΤΩΠΟ ( Ε.ΛΑ.Μ)": "Ε.ΛΑ.Μ",
-   "ΕΘΝΙΚΟ ΛΑΪΚΟ ΜΕΤΩΠΟ (Ε.ΛΑ.Μ)": "Ε.ΛΑ.Μ",
-   "ΕΘΝΙΚΟ ΛΑΪΚΟ ΜΕΤΩΠΟ (Ε.ΛΑ.Μ.)": "Ε.ΛΑ.Μ.",
-   "ΕΝΩΜΕΝΟΙ ΔΗΜΟΚΡΑΤΕΣ (Ε.ΔΗ)": "Ε.ΔΗ",
-   "ΕΥΡΩΠΑΪΚΟ ΚΟΜΜΑ (ΕΥΡΩ.ΚΟ)": "ΕΥΡΩ.ΚΟ",
-   "ΚΥΠΡΙΑΚΗ ΠΡΟΟΔΕΥΤΙΚΗ ΣΥΝΕΡΓΑΣΙΑ (ΚΥ.ΠΡΟ.Σ)": "ΚΥ.ΠΡΟ.Σ",
-   "ΚΥΡΙΑΚΟΥ (ΟΥΤΟΠΟΣ) ΚΩΣΤΑΣ": "ΚΥΡΙΑΚΟΥ",
-   "ΟΡΓΑΝΩΣΗ ΑΓΩΝΙΣΤΩΝ ΔΙΚΑΙΟΣΥΝΗΣ (Ο.Α.Δ)": "Ο.Α.Δ"
+   "ΑΓΓΕΛΗ ΑΝΤΩΝΗΣ": "ANGELI ANTONIS",
+   "ΑΔΗΚ": "ADIK",
+   "ΑΚΕΛ (ΑΝΟΡΘΩΤΙΚΟ ΚΟΜΜΑ ΕΡΓΑΖΟΜΕΝΟΥ ΛΑΟΥ)": "AKEL",
+   "ΑΚΕΛ - ΑΡΙΣΤΕΡΑ ΝΕΕΣ ΔΥΝΑΜΕΙΣ": "AKEL",
+   "ΑΚΕΛ-ΑΡΙΣΤΕΡΑ-ΝΕΕΣ ΔΥΝΑΜΕΙΣ": "AKEL",
+   "ΑΛΛΑΓΗ ΓΕΝΙΑΣ": "ALLAGI GENIAS",
+   "ΑΛΛΗΛΕΓΓΥΗ": "ALLILENGYI",
+   "ΑΜΜΟΧΩΣΤΟΣ ΓΙΑ ΤΗΝ ΚΥΠΡΟ": "AMMOCHOSTOS GIA TIN KYPRO",
+   "ΑΡΙΣΤΕΙΔΗΣ ΧΑΡΑΛΑΜΠΟΣ": "ARISTEIDIS CHARALAMPOS",
+   "ΑΦΥΠΝΙΣΗ -2020-": "AFYPNISI -2020-",
+   "ΓΙΑΣΕΜΙΔΗΣ ΠΕΤΡΟΣ": "GIASEMIDIS PETROS",
+   "ΓΡΑΦΕΙΟ ΔΙΚΑΙΩΜΑΤΩΝ ΠΟΛΙΤΗ(ΛΑ.ΣΟ.Κ)": "LA.SO.K",
+   "ΔΗΜΟΚΡΑΤΙΚΗ ΠΑΡΑΤΑΞΗ": "DIMOKRATIKI PARATAXI",
+   "ΔΗΜΟΚΡΑΤΙΚΟ ΚΟΜΜΑ": "DIMOKRATIKO KOMMA",
+   "ΔΗΜΟΚΡΑΤΙΚΟ ΚΟΜΜΑ (ΔΗ.ΚΟ)": "DI.KO",
+   "ΔΗΜΟΚΡΑΤΙΚΟΣ ΣΥΝΑΓΕΡΜΟΣ": "DISY",
+   "ΔΗΜΟΚΡΑΤΙΚΟΣ ΣΥΝΑΓΕΡΜΟΣ (ΔΗ.ΣΥ)": "DI.SY",
+   "Ε.ΔΗ": "E.DI",
+   "ΕΔΕΚ ΚΙΝΗΜΑ ΣΟΣΙΑΛΔΗΜΟΚΡΑΤΩΝ": "EDEK",
+   "ΕΘΝΙΚΟ ΛΑΪΚΟ ΜΕΤΩΠΟ ( Ε.ΛΑ.Μ)": "E.LA.M",
+   "ΕΘΝΙΚΟ ΛΑΪΚΟ ΜΕΤΩΠΟ (Ε.ΛΑ.Μ)": "E.LA.M",
+   "ΕΘΝΙΚΟ ΛΑΪΚΟ ΜΕΤΩΠΟ (Ε.ΛΑ.Μ.)": "E.LA.M.",
+   "ΕΝΕΡΓΟΙ ΠΟΛΙΤΕΣ-ΚΙΝΗΜΑ ΕΝ.ΚΥΠ. ΚΥΝΗΓΩΝ": "EP",
+   "ΕΝΩΜΕΝΟΙ ΔΗΜΟΚΡΑΤΕΣ (Ε.ΔΗ)": "E.DI",
+   "ΕΥΡΩΠΑΪΚΗ ΔΗΜΟΚΡΑΤΙΑ": "EVROPAIKI DIMOKRATIA",
+   "ΕΥΡΩΠΑΪΚΟ ΚΟΜΜΑ (ΕΥΡΩ.ΚΟ)": "EVRO.KO",
+   "ΕΥΣΤΡΑΤΙΟΥ ΑΝΔΡΕΑΣ": "EFSTRATIOU ANDREAS",
+   "ΖΥΓΟΣ ΚΙΝΗΜΑ ΑΝΕΞΑΡΤΗΤΩΝ ΠΟΛΙΤΩΝ": "ZYGOS KINIMA ANEXARTITON POLITON",
+   "ΘΕΜΙΣΤΟΚΛΕΟΥΣ ΑΒΡΑΑΜ": "THEMISTOKLEOUS AVRAAM",
+   "ΘΕΟΔΟΥΛΟΥ ΘΕΟΔΟΥΛΟΣ": "THEODOULOU THEODOULOS",
+   "ΚΙΝΗΜΑ ΕΛΕΥΘΕΡΟΙ ΠΟΛΙΤΕΣ": "KINIMA ELEFTHEROI POLITES",
+   "ΚΙΝΗΜΑ ΟΙΚΟΛΟΓΩΝ - ΣΥΝΕΡΓΑΣΙΑ ΠΟΛΙΤΩΝ": "KOP",
+   "ΚΙΝΗΜΑ ΟΙΚΟΛΟΓΩΝ ΠΕΡΙΒΑΛΛΟΝΤΙΣΤΩΝ": "KOP",
+   "ΚΙΝΗΜΑ ΟΙΚΟΛΟΓΩΝ-ΣΥΝΕΡΓΑΣΙΑ ΠΟΛΙΤΩΝ": "KOP",
+   "ΚΙΝΗΜΑ ΣΟΣΙΑΛΔΗΜΟΚΡΑΤΩΝ ΕΔΕΚ": "EDEK",
+   "ΚΙΣΟΣ": "KISOS",
+   "ΚΟΙΝΩΝΙΚΟ ΚΙΝΗΜΑ ΣΗΜΑΙΑ": "KOINONIKO KINIMA SIMAIA",
+   "ΚΟΜΜΑ ΓΙΑ ΤΑ ΖΩΑ ΚΥΠΡΟΥ": "KOMMA GIA TA ZOA KYPROU",
+   "ΚΥΠΡΙΑΚΗ ΠΡΟΟΔΕΥΤΙΚΗ ΣΥΝΕΡΓΑΣΙΑ (ΚΥ.ΠΡΟ.Σ)": "KY.PRO.S",
+   "ΚΥΡΙΑΚΟΥ (ΟΥΤΟΠΟΣ) ΚΩΣΤΑΣ": "KYRIAKOU",
+   "ΚΥΡΙΑΚΟΥ ΚΩΣΤΑΣ": "KYRIAKOU KOSTAS",
+   "ΚΩΝΣΤΑΝΤΙΝΟΥ ΑΝΔΡΕΑΣ": "KONSTANTINOU ANDREAS",
+   "ΚΩΝΣΤΑΝΤΙΝΟΥ ΜΑΡΙΟΣ": "KONSTANTINOU MARIOS",
+   "ΚΩΝΣΤΑΝΤΙΝΟΥ ΝΕΟΦΥΤΟΣ": "KONSTANTINOU NEOFYTOS",
+   "ΚΩΣΤΑ ΧΡΙΣΤΑΚΗΣ": "KOSTA CHRISTAKIS",
+   "ΛΑΪΚΟ ΣΟΣΙΑΛΙΣΤΙΚΟ ΚΙΝΗΜΑ": "LAIKO SOSIALISTIKO KINIMA",
+   "ΜΑΡΔΑΠΗΤΤΑΣ ΧΡΥΣΑΝΘΟΣ": "MARDAPITTAS CHRYSANTHOS",
+   "ΜΙΧΑΗΛ ΑΝΑΣΤΑΣΗΣ": "MICHAIL ANASTASIS",
+   "ΝΕΟΙ ΟΡΙΖΟΝΤΕΣ": "NEOI ORIZONTES",
+   "ΟΛΟΙ ΣΤΟΝ ΑΓΩΝΑ": "OLOI STON AGONA",
+   "ΟΡΓΑΝΩΣΗ ΑΓΩΝΙΣΤΩΝ ΔΙΚΑΙΟΣΥΝΗΣ (Ο.Α.Δ)": "O.A.D",
+   "ΠΑΤΡΙΩΤΙΚΟΣ ΣΥΝΑΣΠΙΣΜΟΣ": "PATRIOTIKOS SYNASPISMOS",
+   "ΠΑΥΛΙΔΗΣ ΣΤΥΛΙΑΝΟΣ": "PAVLIDIS STYLIANOS",
+   "ΠΙΕΡΙΔΗΣ ΑΝΤΩΝΗΣ": "PIERIDIS ANTONIS",
+   "ΠΝΟΗ ΛΑΟΥ": "PNOI LAOU",
+   "ΠΟΛΙΤΙΚΟ ΚΙΝΗΜΑ ΚΥΝΗΓΩΝ": "POLITIKO KINIMA KYNIGON",
+   "ΠΟΥΡΓΟΥΡΙΔΗΣ ΕΥΑΓΓΕΛΟΣ": "POURGOURIDIS EVANGELOS",
+   "ΣΠΑΡΟΣ ΦΟΙΒΟΣ": "SPAROS FOIVOS",
+   "ΣΤΑΥΡΟΥ ΛΟΥΚΑΣ": "STAVROU LOUKAS",
+   "ΣΤΑΥΡΟΥ ΠΑΜΠΟΣ": "STAVROU PAMPOS",
+   "ΣΥΜΜΑΧΙΑ ΠΟΛΙΤΩΝ": "SYMMACHIA POLITON",
+   "ΤΣΑΓΓΑΡΙΔΗΣ ΚΩΣΤΑΣ": "TSANGARIDIS KOSTAS",
+   "ΧΡΙΣΤΟΔΟΥΛΟΥ ΧΡΙΣΤΟΔΟΥΛΟΣ": "CHRISTODOULOU CHRISTODOULOS",
+   "ΧΡΙΣΤΟΥ ΑΝΔΡΕΑΣ": "CHRISTOU ANDREAS",
+   "ΧΡΙΣΤΟΦΟΡΟΥ ΓΕΩΡΓΙΟΣ": "CHRISTOFOROU GEORGIOS",
+   "ΧΡΥΣΑΝΘΟΥ ΣΠΥΡΟΣ": "CHRYSANTHOU SPYROS"
   }
  },
  "danmark/dst_church": {
@@ -5447,6 +5608,18 @@
   },
   "religion": {
    "Other stated religions (2)": "Other stated religions"
+  }
+ },
+ "eire/oireachtas_dail_seats": {
+  "parliament_seats": {
+   "Green Party/Comhaontas Glas": "GREEN"
+  }
+ },
+ "ellada/areiospagos_vouli2023_seats": {
+  "parliament_seats": {
+   "Dimokratiko Patriotiko Kinima \"NIKI\"": "NIKI",
+   "Kommounistiko Komma Elladas (KKE)": "KKE",
+   "PASOK – Kinima Allagis": "PASOK"
   }
  },
  "ellada/elstat_census1991_timeline": {
@@ -8442,6 +8615,12 @@
    "valgevenelased": "Belorussians"
   }
  },
+ "estonia/valimised_riigikogu_seats": {
+  "parliament_seats": {
+   "Eesti Konservatiivne Rahvaerakond": "EKRE",
+   "Sotsiaaldemokraatlik Erakond": "SDE"
+  }
+ },
  "europa/euned_national": {
   "national_election": {
    "AGRARNA STRANKA - POKRET ZA HRVATSKU POLJOPRIVREDU, AKCIJA ZA PROMJENE": "AGRARNA",
@@ -9354,9 +9533,11 @@
  },
  "georgia/cec_parliament2024_seats": {
   "parliament_seats": {
-   "„გახარია საქართველოსთვის”": "გახარია საქართველოსთვის",
-   "„ერთიანობა-ნაციონალური მოძრაობა”": "ერთიანობა-ნაციონალური მოძრაობა",
-   "„ძლიერი საქართველო-ლელო, ხალხისთვის, თავისუფლებისთვის!”": "ძლიერი საქართველო-ლელო, ხალხისთვის, თავისუფლებისთვის!"
+   "კოალიცია ცვლილებისთვის გვარამია მელია გირჩი დროა": "Koalitsia tsvlilebistvis gvaramia melia girchi droa",
+   "ქართული ოცნება": "Kartuli otsneba",
+   "„გახარია საქართველოსთვის”": "Gakharia sakartvelostvis",
+   "„ერთიანობა-ნაციონალური მოძრაობა”": "Ertianoba-natsionaluri modzraoba",
+   "„ძლიერი საქართველო-ლელო, ხალხისთვის, თავისუფლებისთვის!”": "Dzlieri sakartvelo-lelo, khalkhistvis, tavisuplebistvis!"
   }
  },
  "georgia/geostat_census1989_timeline": {
@@ -9572,6 +9753,11 @@
    "სხვა": "Other",
    "უკრაინა": "Ukraine",
    "ყაზახეთი": "Kazakhstan"
+  }
+ },
+ "georgia/government": {
+  "head_of_government_party": {
+   "ქართული ოცნება": "Kartuli otsneba"
   }
  },
  "gibraltar/census2001_timeline": {
@@ -10014,6 +10200,14 @@
    "Deutsch": "German",
    "Italienisch": "Italian",
    "Ladinisch": "Ladin"
+  }
+ },
+ "italia/camera_gruppi_seats": {
+  "parliament_seats": {
+   "ALLEANZA VERDI E SINISTRA": "AVS",
+   "FORZA ITALIA - BERLUSCONI PRESIDENTE - PPE": "PPE",
+   "LEGA - SALVINI PREMIER": "LEGA",
+   "PARTITO DEMOCRATICO - ITALIA DEMOCRATICA E PROGRESSISTA": "PD"
   }
  },
  "italia/eligendo_camera": {
@@ -11218,8 +11412,13 @@
  "lietuva/lrs_seimas_seats": {
   "parliament_seats": {
    "Demokratų sąjunga „Vardan Lietuvos“": "Vardan Lietuvos",
-   "Partija „Laisvė ir teisingumas“": "Laisvė ir teisingumas",
-   "Politinė partija „Nemuno Aušra“": "Nemuno Aušra"
+   "Lietuvos lenkų rinkimų akcija-Krikščioniškų šeimų sąjunga": "LLRA",
+   "Lietuvos socialdemokratų partija": "LSDP",
+   "Lietuvos valstiečių ir žaliųjų sąjunga": "LVZS",
+   "Nacionalinis susivienijimas": "NS",
+   "Partija „Laisvė ir teisingumas“": "LT",
+   "Politinė partija „Nemuno Aušra“": "Nemuno Aušra",
+   "Tėvynės sąjunga-Lietuvos krikščionys demokratai": "TS-LKD"
   }
  },
  "lietuva/lsd_census2021": {
@@ -13678,8 +13877,8 @@
  },
  "polska/government": {
   "government_parties": {
-   "KOALICYJNY KOMITET WYBORCZY KOALICJA OBYWATELSKA PO .N IPL ZIELONI": "KOALICJA OBYWATELSKA PO .N IPL ZIELONI",
-   "KOALICYJNY KOMITET WYBORCZY TRZECIA DROGA POLSKA 2050 SZYMONA HOŁOWNI - POLSKIE STRONNICTWO LUDOWE": "TRZECIA DROGA POLSKA 2050 SZYMONA HOŁOWNI - POLSKIE STRONNICTWO LUDOWE",
+   "KOALICYJNY KOMITET WYBORCZY KOALICJA OBYWATELSKA PO .N IPL ZIELONI": "KO",
+   "KOALICYJNY KOMITET WYBORCZY TRZECIA DROGA POLSKA 2050 SZYMONA HOŁOWNI - POLSKIE STRONNICTWO LUDOWE": "TD",
    "KOMITET WYBORCZY NOWA LEWICA": "NOWA LEWICA"
   },
   "head_of_government_party": {
@@ -15667,6 +15866,15 @@
    "PESSOAS-ANIMAIS-NATUREZA": "PAN"
   }
  },
+ "romania/cdep_camera_seats": {
+  "parliament_seats": {
+   "Alianta Pentru Unirea Romanilor": "AUR",
+   "Partidul National Liberal": "PNL",
+   "Partidul Social Democrat": "PSD",
+   "Uniunea Democrata Maghiara Din Romania": "UDMR",
+   "Uniunea Salvati Romania": "USR"
+  }
+ },
  "romania/ins_census1992_timeline": {
   "ethnicity": {
    "Alta etnie": "Other ethnicity",
@@ -15984,6 +16192,17 @@
    "Reformata": "Reformed",
    "Romano-Catolica": "Roman Catholic",
    "Unitariana (Biserica Unitariana Maghiara)": "Unitarian (Hungarian Unitarian Church)"
+  }
+ },
+ "russia/duma_transcript2026_seats": {
+  "parliament_seats": {
+   "Всероссийская политическая партия \"ЕДИНАЯ РОССИЯ\"": "YEDINAYA ROSSIYA",
+   "Всероссийская политическая партия \"РОДИНА\"": "RODINA",
+   "КПРФ — политическая партия КОММУНИСТИЧЕСКАЯ ПАРТИЯ РОССИЙСКОЙ ФЕДЕРАЦИИ": "KPRF",
+   "Политическая партия \"НОВЫЕ ЛЮДИ\"": "NOVYYE LYUDI",
+   "Политическая партия ЛДПР — Либерально-демократическая партия России": "LDPR",
+   "Социалистическая политическая партия СПРАВЕДЛИВАЯ РОССИЯ": "SPRAVEDLIVAYA ROSSIYA",
+   "самовыдвиженцы": "samovydvizhentsy"
   }
  },
  "russia/rosstat_vpn2002_timeline": {
@@ -16891,6 +17110,11 @@
    "Sammarinesi": "Sammarinese"
   }
  },
+ "severna_makedonija/government": {
+  "head_of_government_party": {
+   "ВМРО-ДПМНЕ": "VMRO-DPMNE"
+  }
+ },
  "severna_makedonija/makstat_census1994_timeline": {
   "ethnicity": {
    "Австријци": "Austrian",
@@ -17048,6 +17272,27 @@
    "Православни": "Orthodox",
    "Протестанти": "Protestants",
    "Христијани": "Christians"
+  }
+ },
+ "severna_makedonija/sobranie_pratenici_seats": {
+  "parliament_seats": {
+   "Албанска лига": "Albanska liga",
+   "Алијанса за Албанците": "Alijansa za Albancite",
+   "Алтернатива": "Alternativa",
+   "ВМРО-ДПМНЕ": "VMRO-DPMNE",
+   "Движење БЕСА": "Dviženje BESA",
+   "Движење ЗНАМ": "Dviženje ZNAM",
+   "Движење на Турците на Македонија за правда и демократија": "Dviženje na Turcite na Makedonija za pravda i demokratija",
+   "Движење „Попули“": "Populi",
+   "Демократска партија на Албанците": "Demokratska partija na Albancite",
+   "Демократска партија на Србите": "Demokratska partija na Srbite",
+   "Демократска унија за интеграција": "Demokratska unija za integracija",
+   "Левица": "Levica",
+   "Либерално-демократска партија": "Liberalno-demokratska partija",
+   "Независни пратеници": "Nezavisni pratenici",
+   "Нова социјалдемократска партија": "Nova socijaldemokratska partija",
+   "Социјалдемократски сојуз на Македонија": "Socijaldemokratski sojuz na Makedonija",
+   "Социјалистичка партија на Македонија": "Socijalistička partija na Makedonija"
   }
  },
  "slovensko/government": {
@@ -17604,9 +17849,12 @@
  "srbija/rik_parliament2026_seats": {
   "parliament_seats": {
    "USAME ZUKORLIĆ (SPP) POKRET ZA UJEDINJENJE / УСАМЕ ЗУКОРЛИЋ (СПП) ПОКРЕТ ЗА УЈЕДИЊЕЊЕ": "SPP",
-   "РАСИМ ЉАЈИЋ – ЉУДСКИ (СДП – ЦДП)": "ЉУДСКИ",
-   "„АЛБАНСКА КОАЛИЦИЈА” – “KOALICIONI SHQIPTAR”": "АЛБАНСКА КОАЛИЦИЈА” – “KOALICIONI SHQIPTAR",
-   "„СТУДЕНТСКА ЛИСТА – СТУДЕНТИ ПОБЕЂУЈУ”": "СТУДЕНТСКА ЛИСТА – СТУДЕНТИ ПОБЕЂУЈУ"
+   "VAJDASÁGI MAGYAR SZÖVETSÉG – DR. PÁSZTOR BÁLINT – САВЕЗ ВОЈВОЂАНСКИХ МАЂАРА – ДР БАЛИНТ ПАСТОР": "VAJDASÁGI MAGYAR SZÖVETSÉG – DR. PÁSZTOR BÁLINT – SAVEZ VOJVOĐANSKIH MAĐARA – DR BALINT PASTOR",
+   "АЛЕКСАНДАР ВУЧИЋ – УЈЕДИЊЕНА СРБИЈА": "ALEKSANDAR VUČIĆ – UJEDINJENA SRBIJA",
+   "РАСИМ ЉАЈИЋ – ЉУДСКИ (СДП – ЦДП)": "LJUDSKI",
+   "СДА САНЏАКА – ЧУВАРИ САНЏАКА SDA SANDŽAKA – ČUVARI SANDŽAKA": "SDA SANDŽAKA – ČUVARI SANDŽAKA",
+   "„АЛБАНСКА КОАЛИЦИЈА” – “KOALICIONI SHQIPTAR”": "ALBANSKA KOALICIJA – KOALICIONI SHQIPTAR",
+   "„СТУДЕНТСКА ЛИСТА – СТУДЕНТИ ПОБЕЂУЈУ”": "STUDENTSKA LISTA – STUDENTI POBEĐUJU"
   }
  },
  "srbija/rzs_census1991_timeline": {
@@ -18634,15 +18882,17 @@
  },
  "ukraine/cvk_rada2019_seats": {
   "parliament_seats": {
-   "ПОЛІТИЧНА ПАРТІЯ \"ЄВРОПЕЙСЬКА СОЛІДАРНІСТЬ\"": "ЄВРОПЕЙСЬКА СОЛІДАРНІСТЬ",
-   "ПОЛІТИЧНА ПАРТІЯ \"БІЛА ЦЕРКВА РАЗОМ\"": "БІЛА ЦЕРКВА РАЗОМ",
-   "ПОЛІТИЧНА ПАРТІЯ \"ГОЛОС\"": "ГОЛОС",
-   "ПОЛІТИЧНА ПАРТІЯ \"ОБ’ЄДНАННЯ \"САМОПОМІЧ\"": "ОБ’ЄДНАННЯ",
-   "ПОЛІТИЧНА ПАРТІЯ \"ОПОЗИЦІЙНА ПЛАТФОРМА – ЗА ЖИТТЯ\"": "ОПОЗИЦІЙНА ПЛАТФОРМА – ЗА ЖИТТЯ",
-   "ПОЛІТИЧНА ПАРТІЯ \"ОПОЗИЦІЙНИЙ БЛОК\"": "ОПОЗИЦІЙНИЙ БЛОК",
-   "ПОЛІТИЧНА ПАРТІЯ \"СЛУГА НАРОДУ\"": "СЛУГА НАРОДУ",
-   "ПОЛІТИЧНА ПАРТІЯ ВСЕУКРАЇНСЬКЕ ОБ’ЄДНАННЯ \"БАТЬКІВЩИНА\"": "БАТЬКІВЩИНА",
-   "ПОЛІТИЧНА ПАРТІЯ ВСЕУКРАЇНСЬКЕ ОБ’ЄДНАННЯ \"СВОБОДА\"": "СВОБОДА"
+   "ПОЛІТИЧНА ПАРТІЯ \"ЄВРОПЕЙСЬКА СОЛІДАРНІСТЬ\"": "YEVROPEISKA SOLIDARNIST",
+   "ПОЛІТИЧНА ПАРТІЯ \"БІЛА ЦЕРКВА РАЗОМ\"": "BILA TSERKVA RAZOM",
+   "ПОЛІТИЧНА ПАРТІЯ \"ГОЛОС\"": "HOLOS",
+   "ПОЛІТИЧНА ПАРТІЯ \"ОБ’ЄДНАННЯ \"САМОПОМІЧ\"": "OBIEDNANNIA SAMOPOMICH",
+   "ПОЛІТИЧНА ПАРТІЯ \"ОПОЗИЦІЙНА ПЛАТФОРМА – ЗА ЖИТТЯ\"": "OPOZYTSIINA PLATFORMA – ZA ZHYTTIA",
+   "ПОЛІТИЧНА ПАРТІЯ \"ОПОЗИЦІЙНИЙ БЛОК\"": "OPOZYTSIINYI BLOK",
+   "ПОЛІТИЧНА ПАРТІЯ \"СЛУГА НАРОДУ\"": "SLUHA NARODU",
+   "ПОЛІТИЧНА ПАРТІЯ ЄДИНИЙ ЦЕНТР": "YEDYNYI TSENTR",
+   "ПОЛІТИЧНА ПАРТІЯ ВСЕУКРАЇНСЬКЕ ОБ’ЄДНАННЯ \"БАТЬКІВЩИНА\"": "BATKIVSHCHYNA",
+   "ПОЛІТИЧНА ПАРТІЯ ВСЕУКРАЇНСЬКЕ ОБ’ЄДНАННЯ \"СВОБОДА\"": "SVOBODA",
+   "САМОВИСУВАННЯ": "SAMOVYSUVANNIA"
   }
  },
  "ukraine/ukrstat_census2001": {
