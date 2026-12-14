@@ -1054,6 +1054,28 @@
    "УЈЕДИЊЕНА СРПСКА": "UJEDINJENA SRPSKA"
   }
  },
+ "bih/cik_psbih2026": {
+  "national_election": {
+   "HDZ BIH, HSP BIH, HKDU, HSP AS, HDU, HSP HB, HRAST": "HKDU",
+   "HRVATSKA PETORKA HDZ 1990, HRS, HNP, HDS I HSS": "HRS",
+   "NAROD I PRAVDA, SDBIH": "SDBIH",
+   "NES BIH, PDA, NAPRIJED! - ZA EVROPSKU BIH ZAJEDNO": "PDA",
+   "SBIH - STRANKA ZA BOSNU I HERCEGOVINU": "SBIH",
+   "SDA - STRANKA DEMOKRATSKE AKCIJE": "SDA",
+   "SDP - SOCIJALDEMOKRATSKA PARTIJA BOSNE I HERCEGOVINE": "SDP",
+   "ŽELJKO KOMŠIĆ - ZA GRAĐANSKU DRŽAVU - DF/GS": "DF/GS",
+   "ВОЉА НАРОДА СРПСКЕ - ДР ВЛАДО ЂАЈИЋ": "VOLJA NARODA SRPSKE - DR VLADO ĐAJIĆ",
+   "ДНС-НПС БАЊАЦ-НЕШИЋ": "DNS-NPS BANJAC-NEŠIĆ",
+   "ДРАШКО СТАНИВУКОВИЋ - ПОКРЕТ СИГУРНА СРПСКА (ПСС,ПДП,НПСП..)": "PSS",
+   "ЗА ПРАВДУ И РЕД - ЛИСТА НЕБОЈШЕ ВУКАНОВИЋА": "ZA PRAVDU I RED - LISTA NEBOJŠE VUKANOVIĆA",
+   "НАРОДНИ ФРОНТ - ЈЕЛЕНА ТРИВИЋ": "NARODNI FRONT - JELENA TRIVIĆ",
+   "САВЕЗ НЕЗАВИСНИХ СОЦИЈАЛДЕМОКРАТА - СНСД - МИЛОРАД ДОДИК": "SNSD",
+   "СОЦИЈАЛИСТИЧКА ПАРТИЈА ПЕТАР ЂОКИЋ - ДЕМОС": "DEMOS",
+   "СПС - СОЦИЈАЛИСТИЧКА ПАРТИЈА СРПСКЕ - ГОРАН СЕЛАК": "SPS",
+   "СРПСКА ДЕМОКРАТСКА СТРАНКА - ВОЉА НАРОДА": "SRPSKA DEMOKRATSKA STRANKA - VOLJA NARODA",
+   "УЈЕДИЊЕНА СРПСКА": "UJEDINJENA SRPSKA"
+  }
+ },
  "bih/fzs_census1991_timeline": {
   "ethnicity": {
    "ALBANCI": "Albanians",
@@ -2470,6 +2492,18 @@
    "Křesť.demokr.unie-Čs.str.lid.": "KDU-CSL",
    "Občanská demokratická strana": "ODS",
    "Česká str.sociálně demokrat.": "CSSD"
+  }
+ },
+ "crna_gora/dik_parliament2023": {
+  "national_election": {
+   "\"НАРОДНА КОАЛИЦИЈА – СЛОЖНО И ТАЧКА\" - (Дејан Вукшић - Демохришћански покрет; Марко Милачић – Права Црна Гора; Владислав Дајковић – Слободна Црна Гора; Драгица Перовић - Демократска српска странка; др Новица Станић - Покрет за Пљевља)": "NARODNA KOALICIJA – SLOŽNO I TAČKA",
+   "\"ПРАВДА ЗА СВЕ!\" - др ВЛАДИМИР ЛЕПОСАВИЋ": "PRAVDA ZA SVE!",
+   "Albanski forum - Nik Gjeloshaj \"BESA za Evropski Razvoj\" Forumi shqiptar - Nik Gjeloshaj \"BESA për Zhvillim Evropian\"": "Albanski forum - Nik Gjeloshaj \"BESA za Evropski Razvoj\" Forumi shqiptar - Nik Gjeloshaj \"BESA për Zhvillim Evropian",
+   "HGI – Na pravoj strani svijeta": "HGI",
+   "SDP – ZA NAŠU KUĆU": "SDP",
+   "SNP - DEMOS - ZA TEBE.": "SNP",
+   "ZAJEDNO! Za budućnost koja ti pripada - Danijel Živković (DPS, SD, DUA, LP)": "DPS",
+   "ЗА БУДУЋНОСТ ЦРНЕ ГОРЕ (НОВА СРПСКА ДЕМОКРАТИЈА, ДЕМОКРАТСКА НАРОДНА ПАРТИЈА ЦРНЕ ГОРЕ, РАДНИЧКА ПАРТИЈА)": "ZA BUDUĆNOST CRNE GORE (NOVA SRPSKA DEMOKRATIJA, DEMOKRATSKA NARODNA PARTIJA CRNE GORE, RADNIČKA PARTIJA)"
   }
  },
  "crna_gora/dik_parliament2023_seats": {
@@ -5610,9 +5644,48 @@
    "Other stated religions (2)": "Other stated religions"
   }
  },
+ "eire/dhlgh_dail2024": {
+  "national_election": {
+   "Green Party/Comhaontas Glas": "GREEN",
+   "Irish Freedom Party (I.F.P.)": "I.F.P."
+  }
+ },
  "eire/oireachtas_dail_seats": {
   "parliament_seats": {
    "Green Party/Comhaontas Glas": "GREEN"
+  }
+ },
+ "ellada/areiospagos_vouli2023": {
+  "national_election": {
+   "ΑΝΤΙΚΑΠΙΤΑΛΙΣΤΙΚΗ ΑΡΙΣΤΕΡΗ ΣΥΝΕΡΓΑΣΙΑ για την ΑΝΑΤΡΟΠΗ–Μέτωπο της Αντικαπιταλιστικής, Επαναστατικής Κομμουνιστικής Αριστεράς και της Ριζοσπαστικής Οικολογίας": "ANTIKAPITALISTIKI ARISTERI SYNERGASIA",
+   "ΔΗΜΟΚΡΑΤΙΚΟ ΠΑΤΡΙΩΤΙΚΟ ΚΙΝΗΜΑ \"ΝΙΚΗ\"": "NIKI",
+   "ΕΘΝΙΚΟ ΜΕΤΩΠΟ": "ETHNIKO METOPO",
+   "ΕΛΛΗΝΙΚΗ ΛΥΣΗ-ΚΥΡΙΑΚΟΣ ΒΕΛΟΠΟΥΛΟΣ": "ELLINIKI LYSI-KYRIAKOS VELOPOULOS",
+   "ΕΛΛΗΝΩΝ ΣΥΝΕΛΕΥΣΙΣ": "ELLINON SYNELEFSIS",
+   "ΕΝΩΣΗ ΚΕΝΤΡΩΩΝ": "ENOSI KENTROON",
+   "ΕΥ-ΚΙΝΗΣΗ": "Ef-KINISI",
+   "ΚΙΝΗΜΑ ΦΤΩΧΩΝ ΕΛΛΑΔΟΣ": "KINIMA FTOCHON ELLADOS",
+   "ΚΟΜΜΟΥΝΙΣΤΙΚΟ ΚΟΜΜΑ ΕΛΛΑΔΑΣ": "KOMMOUNISTIKO KOMMA ELLADAS",
+   "ΚΟΜΜΟΥΝΙΣΤΙΚΟ ΚΟΜΜΑ ΕΛΛΑΔΑΣ (μαρξιστικό-λενινιστικό)": "KOMMOUNISTIKO KOMMA ELLADAS (marxistiko-leninistiko)",
+   "ΛΑΪΚΟ ΕΥΡΩΠΑΪΚΟ ΚΟΜΜΑ": "LAIKO EVROPAIKO KOMMA",
+   "ΜΑΡΞΙΣΤΙΚΟ-ΛΕΝΙΝΙΣΤΙΚΟ ΚΟΜΜΟΥΝΙΣΤΙΚΟ ΚΟΜΜΑ ΕΛΛΑΔΑΣ": "MARXISTIKO-LENINISTIKO KOMMOUNISTIKO KOMMA ELLADAS",
+   "ΜΕΡΑ 25 - ΣΥΜΜΑΧΙΑ ΓΙΑ ΤΗ ΡΗΞΗ": "MERA 25 - SYMMACHIA GIA TI RIXI",
+   "ΝΕΑ ΔΗΜΟΚΡΑΤΙΑ": "NEA DIMOKRATIA",
+   "ΟΑΚΚΕ - ΟΡΓΑΝΩΣΗ ΓΙΑ ΤΗΝ ΑΝΑΣΥΓΚΡΟΤΗΣΗ ΤΟΥ ΚΚΕ": "OAKKE",
+   "ΟΡΑΜΑ ΑΝΑΓΕΝΝΗΣΗΣ ΕΛΛΑΔΟΣ": "ORAMA ANAGENNISIS ELLADOS",
+   "ΟΡΓΑΝΩΣΗ ΚΟΜΜΟΥΝΙΣΤΩΝ ΔΙΕΘΝΙΣΤΩΝ ΕΛΛΑΔΑΣ": "ORGANOSI KOMMOUNISTON DIETHNISTON ELLADAS",
+   "Οικολόγοι ΠΡΑΣΙΝΟΙ-ΠΡΑΣΙΝΗ ΕΝΟΤΗΤΑ": "Oikologoi PRASINOI-PRASINI ENOTITA",
+   "ΠΑΝΑΘΗΝΑΪΚΟ ΚΙΝΗΜΑ": "PANATHINAIKO KINIMA",
+   "ΠΑΣΟΚ-ΚΙΝΗΜΑ ΑΛΛΑΓΗΣ": "PASOK-KINIMA ALLAGIS",
+   "ΠΑΤΡΙΩΤΙΚΟΣ ΣΥΝΑΣΠΙΣΜΟΣ": "PATRIOTIKOS SYNASPISMOS",
+   "ΠΛΕΥΣΗ ΕΛΕΥΘΕΡΙΑΣ-ΖΩΗ ΚΩΝΣΤΑΝΤΟΠΟΥΛΟΥ": "PLEFSI ELEFTHERIAS-ZOI KONSTANTOPOULOU",
+   "ΠΝΟΗ ΔΗΜΟΚΡΑΤΙΑΣ": "PNOI DIMOKRATIAS",
+   "ΠΡΑΣΙΝΟ ΚΑΙ ΜΩΒ": "PRASINO KAI MOV",
+   "Ρεπουμπλικανικό Κόμμα Ελλάδας-Τ.Ρ.Α.Μ.Π.": "Repoumplikaniko Komma Elladas-T.R.A.M.P.",
+   "ΣΠΑΡΤΙΑΤΕΣ": "SPARTIATES",
+   "ΣΥΝΑΣΠΙΣΜΟΣ ΡΙΖΟΣΠΑΣΤΙΚΗΣ ΑΡΙΣΤΕΡΑΣ - ΠΡΟΟΔΕΥΤΙΚΗ ΣΥΜΜΑΧΙΑ": "SYNASPISMOS RIZOSPASTIKIS ARISTERAS - PROODEFTIKI SYMMACHIA",
+   "ΦΩΝΗ ΛΟΓΙΚΗΣ ΑΦΡΟΔΙΤΗ ΛΑΤΙΝΟΠΟΥΛΟΥ": "FONI LOGIKIS AFRODITI LATINOPOULOU",
+   "ΨΗΦΙΑΚΟΣ ΕΛΛΗΝΙΣΜΟΣ ΕΝ ΤΟ ΟΛΟΝ": "PSIFIAKOS ELLINISMOS EN TO OLON"
   }
  },
  "ellada/areiospagos_vouli2023_seats": {
@@ -8615,6 +8688,14 @@
    "valgevenelased": "Belorussians"
   }
  },
+ "estonia/valimised_riigikogu": {
+  "national_election": {
+   "EESTIMAA ÜHENDATUD VASAKPARTEI": "EÜVP",
+   "Eesti Konservatiivne Rahvaerakond": "EKRE",
+   "Erakond Eestimaa Rohelised": "ROH",
+   "Sotsiaaldemokraatlik Erakond": "SDE"
+  }
+ },
  "estonia/valimised_riigikogu_seats": {
   "parliament_seats": {
    "Eesti Konservatiivne Rahvaerakond": "EKRE",
@@ -8799,6 +8880,41 @@
    "Välfärd och jämlikhet, gemensam lista": "VJ",
    "Zalo un Zemnieku savieniba": "ZZS",
    "[Ny] Liberal Alliance": "LA"
+  }
+ },
+ "europa/euned_national_country": {
+  "national_election": {
+   "AGRARNA STRANKA - POKRET ZA HRVATSKU POLJOPRIVREDU, AKCIJA ZA PROMJENE": "AGRARNA",
+   "AUTOHTONA - HRVATSKA STRANKA PRAVA - DRAŽEN KELEMINEC - A - HSP - Dražen Keleminec": "HSP",
+   "Alianta Pentru Unirea Romanilor": "AUR",
+   "DOMOVINSKI POKRET - DP, PRAVO I PRAVDA": "DP",
+   "DOMOVINSKI POKRET - DP, PRAVO I PRAVDA, BLOK ZA HRVATSKU - BLOK, AGRAMERI - NEZAVISNA LISTA": "DP",
+   "DOMOVINSKI POKRET - DP, PRAVO I PRAVDA, DEMOKRATSKI HSS - DHSS, ZELENA LISTA": "DP",
+   "DOMOVINSKI POKRET - DP, PRAVO I PRAVDA, DEMOKRATSKI HSS - DHSS, ZELENA LISTA, AGRAMERI - NEZAVISNA LISTA": "DP",
+   "DOMOVINSKI POKRET - DP, PRAVO I PRAVDA, NEZAVISNI, DEMOKRATSKI HSS - DHSS, ZELENA LISTA": "DP",
+   "HRVATSKA DEMOKRATSKA ZAJEDNICA - HDZ, HRVATSKA SOCIJALNO - LIBERALNA STRANKA - HSLS, HRVATSKA DEMOKRŠĆANSKA STRANKA - HDS, HRVATSKA NARODNA STRANKA - LIBERALNI DEMOKRATI - HNS, HRVATSKA STRANKA UMIROVLJENIKA - HSU": "HDZ",
+   "HRVATSKA STRANKA PRAVA - HSP, HRVATSKO BILO, HRVATSKA DEMOKRATSKA SELJAČKA STRANKA - HDSS": "HSP",
+   "ISTARSKI DEMOKRATSKI SABOR - IDS, PRIMORSKO GORANSKI SAVEZ - PGS, UNIJA KVARNERA - UNIJA, ISTARSKA STRANKA UMIROVLJENIKA - PARTITO ISTRIANO DEI PENSIONATI - ISU - PIP, SOCIJALDEMOKRATI, NARODNA STRANKA - REFORMISTI - REFORMISTI, DEMOKRATI, HRVATSKI LABURISTI - STRANKA RADA - LABURISTI": "IDS",
+   "MEĐIMURSKI DEMOKRATSKI SAVEZ - MDS": "MDS",
+   "MOST, HRVATSKI SUVERENISTI, HRVATSKA KONZERVATIVNA STRANKA - HKS, NEZAVISNA LISTA MLADIH - NLM": "MOST",
+   "MOŽEMO! - POLITIČKA PLATFORMA": "MOŽEMO!",
+   "MOŽEMO! - POLITIČKA PLATFORMA, HOĆEMO PRAVEDNO": "MOŽEMO!",
+   "MOŽEMO! - POLITIČKA PLATFORMA, SRĐ JE GRAD": "MOŽEMO!",
+   "NARODNA STRANKA - REFORMISTI - REFORMISTI, PRIMORSKO GORANSKI SAVEZ - PGS, ISTARSKI DEMOKRATSKI SABOR - IDS, UNIJA KVARNERA - UNIJA, STRANKA HRVATSKIH UMIROVLJENIKA - UMIROVLJENICI - UMIROVLJENICI": "PGS",
+   "NEOVISNA LISTA - DAMIR-KRISTIJAN ROGINA": "NEOVISNA",
+   "NEZAVISNA PLATFORMA SJEVERA - NPS": "NPS",
+   "ODLUČNOST I PRAVEDNOST - OIP": "OIP",
+   "Partidul Ecologist Roman": "PER",
+   "Partidul National Liberal": "PNL",
+   "Partidul Social Democrat": "PSD",
+   "RADNIČKA FRONTA - RF": "RF",
+   "SOCIJALDEMOKRATI, ISTARSKI DEMOKRATSKI SABOR - IDS, PRIMORSKO GORANSKI SAVEZ - PGS, HRVATSKI LABURISTI - STRANKA RADA - LABURISTI, DEMOKRATI": "IDS",
+   "SOCIJALDEMOKRATSKA PARTIJA HRVATSKE - SDP, CENTAR, HRVATSKA SELJAČKA STRANKA - HSS, \"DALIJA OREŠKOVIĆ I LJUDI S IMENOM I PREZIMENOM\" - \"DO i SIP\", GRAĐANSKO-LIBERALNI SAVEZ - GLAS": "SDP",
+   "SOCIJALDEMOKRATSKA PARTIJA HRVATSKE - SDP, CENTAR, HRVATSKA SELJAČKA STRANKA - HSS, \"DALIJA OREŠKOVIĆ I LJUDI S IMENOM I PREZIMENOM\" - \"DO i SIP\", NARODNA STRANKA - REFORMISTI - REFORMISTI, GRAĐANSKO-LIBERALNI SAVEZ - GLAS": "SDP",
+   "STRANKA IVANA PERNARA": "SIP",
+   "UMIROVLJENICI ZAJEDNO - POLITIČKA PLATFORMA - UMIROVLJENICI ZAJEDNO, STRANKA UMIROVLJENIKA - SU, BLOK UMIROVLJENICI ZAJEDNO - BUZ, DEMOKRATSKA STRANKA UMIROVLJENIKA - DSU": "SU",
+   "Uniunea Democrata Maghiara Din Romania": "UDMR",
+   "Uniunea Salvati Romania": "USR"
   }
  },
  "europa/euned_national_timeline": {
@@ -9547,6 +9663,28 @@
    "Sans religion": "No religion"
   }
  },
+ "georgia/cec_parliament2024": {
+  "national_election": {
+   "თავისუფალი საქართველო": "Tavisupali sakartvelo",
+   "კოალიცია ცვლილებისთვის გვარამია მელია გირჩი დროა": "Koalitsia tsvlilebistvis gvaramia melia girchi droa",
+   "საქართველოს ლეიბორისტული პარტია": "Sakartvelos leiboristuli partia",
+   "ტრიბუნა": "Tribuna",
+   "ქართველ ერთობა": "Kartvel ertoba",
+   "ქართული ოცნება": "Kartuli otsneba",
+   "„გახარია საქართველოსთვის”": "Gakharia sakartvelostvis",
+   "„გირჩი”": "Girchi",
+   "„ევროპელი დემოკრატები”": "Evropeli demokratebi",
+   "„ერთიანობა-ნაციონალური მოძრაობა”": "Ertianoba-natsionaluri modzraoba",
+   "„მემარცხენე ალიანსი”": "Memartskhene aliansi",
+   "„საქართველოს ერთობისა და განვითარების პარტია”": "Sakartvelos ertobisa da ganvitarebis partia",
+   "„საქართველოს პატრიოტთა ალიანსი”": "Sakartvelos patriotta aliansi",
+   "„საქართველო”": "Sakartvelo",
+   "„შეცვალე საქართველო”": "Shetsvale sakartvelo",
+   "„ჩვენი გაერთიანებული საქართველო”": "Chveni gaertianebuli sakartvelo",
+   "„ჩვენ”": "Chven",
+   "„ძლიერი საქართველო-ლელო, ხალხისთვის, თავისუფლებისთვის!”": "Dzlieri sakartvelo-lelo, khalkhistvis, tavisuplebistvis!"
+  }
+ },
  "georgia/cec_parliament2024_seats": {
   "parliament_seats": {
    "კოალიცია ცვლილებისთვის გვარამია მელია გირჩი დროა": "Koalitsia tsvlilebistvis gvaramia melia girchi droa",
@@ -10221,9 +10359,14 @@
  "italia/camera_gruppi_seats": {
   "parliament_seats": {
    "ALLEANZA VERDI E SINISTRA": "AVS",
-   "FORZA ITALIA - BERLUSCONI PRESIDENTE - PPE": "PPE",
+   "AZIONE-POPOLARI EUROPEISTI RIFORMATORI-RENEW EUROPE": "AZ-PER-RE",
+   "FORZA ITALIA - BERLUSCONI PRESIDENTE - PPE": "FI-PPE",
+   "FRATELLI D'ITALIA": "FDI",
+   "ITALIA VIVA-CASA RIFORMISTA": "IV-CR",
    "LEGA - SALVINI PREMIER": "LEGA",
-   "PARTITO DEMOCRATICO - ITALIA DEMOCRATICA E PROGRESSISTA": "PD"
+   "MOVIMENTO 5 STELLE": "M5S",
+   "NOI MODERATI (NOI CON L'ITALIA, CORAGGIO ITALIA, UDC E ITALIA AL CENTRO)-MAIE-CENTRO POPOLARE": "NM(N-C-U-I)M-CP",
+   "PARTITO DEMOCRATICO - ITALIA DEMOCRATICA E PROGRESSISTA": "PD-IDP"
   }
  },
  "italia/eligendo_camera": {
@@ -10261,6 +10404,11 @@
    "SINISTRA ECOLOGIA LIBERTA'": "SINISTRA ECOLOGIA LIBERTA",
    "SOLIDARIETA'": "SOLIDARIETA",
    "SVILUPPO-LEGALITA'": "SVILUPPO-LEGALITA"
+  }
+ },
+ "italia/government": {
+  "head_of_government_party": {
+   "FRATELLI D'ITALIA": "FDI"
   }
  },
  "italia/istat_avq_religion": {
@@ -10853,6 +11001,17 @@
    "Të tjerë": "Others"
   }
  },
+ "kosovo/kqz_assembly2026": {
+  "national_election": {
+   "AAK - ALEANCA PËR ARDHMËRINË E KOSOVËS": "AAK",
+   "KOSOVA DEMOKRATİK TÜRK PARTİSİ - KDTP": "KDTP",
+   "Koalicija Vakat": "Vakat",
+   "LIDHJA DEMOKRATIKE E KOSOVËS - LDK": "LDK",
+   "PARTIA DEMOKRATIKE E KOSOVËS - PDK": "PDK",
+   "PARTIA ROME E BASHKUAR E KOSOVËS - PREBK": "PREBK",
+   "SOCIJALDEMOKRATSKA UNIJA - SDU": "SDU"
+  }
+ },
  "latvija/csp_census2011": {
   "language_at_home": {
    "Baltkrievu": "Belarusian",
@@ -11360,6 +11519,12 @@
    "Keine Zugehörigkeit": "No religious affiliation",
    "Ohne Angabe": "Not stated",
    "Römisch-katholisch": "Roman Catholic"
+  }
+ },
+ "liechtenstein/statistik_landtag2025": {
+  "national_election": {
+   "Fortschrittliche Bürgerpartei (FBP)": "FBP",
+   "Vaterländische Union (VU)": "VU"
   }
  },
  "liechtenstein/statistik_landtag_seats": {
@@ -11873,6 +12038,22 @@
    "Ukrainiečiai": "Ukrainians",
    "Vokiečiai": "Germans",
    "Žydai": "Jews"
+  }
+ },
+ "lietuva/vrk_seimas": {
+  "national_election": {
+   "Demokratų sąjunga „Vardan Lietuvos“": "Vardan Lietuvos",
+   "Lietuvos lenkų rinkimų akcija-Krikščioniškų šeimų sąjunga": "LLRA",
+   "Lietuvos liaudies partija": "LLP",
+   "Lietuvos regionų partija": "LRP",
+   "Lietuvos socialdemokratų partija": "LSDP",
+   "Lietuvos valstiečių ir žaliųjų sąjunga": "LVZS",
+   "Lietuvos žaliųjų partija": "LZP",
+   "Nacionalinis susivienijimas": "NS",
+   "Partija „Laisvė ir teisingumas“": "LT",
+   "Politinė partija „Nemuno Aušra“": "Nemuno Aušra",
+   "Tautos ir teisingumo sąjunga (centristai, tautininkai)": "TTS",
+   "Tėvynės sąjunga-Lietuvos krikščionys demokratai": "TS-LKD"
   }
  },
  "luxembourg/government": {
@@ -17112,6 +17293,20 @@
    "другие страны мира": "Other countries"
   }
  },
+ "russia/ruwiki_duma2026": {
+  "national_election": {
+   "«Единая Россия»": "Yedinaya Rossiya",
+   "«Зелёные»": "Zelënyye",
+   "«Коммунисты России»": "Kommunisty Rossii",
+   "«Новые люди»": "Novyye lyudi",
+   "«Партия пенсионеров»": "Partiya pensionerov",
+   "«Родина»": "Rodina",
+   "«Справедливая Россия»": "Spravedlivaya Rossiya",
+   "КПРФ": "KPRF",
+   "ЛДПР": "LDPR",
+   "Партия прямой демократии": "pryamoy demokratii"
+  }
+ },
  "san_marino/statistica_cittadinanza": {
   "citizenship_country": {
    "Altri": "Other",
@@ -17288,6 +17483,12 @@
    "Православни": "Orthodox",
    "Протестанти": "Protestants",
    "Христијани": "Christians"
+  }
+ },
+ "severna_makedonija/odihr_sobranie2024": {
+  "national_election": {
+   "Coalition “European Front” (BDI/DUI-led coalition)": "European Front",
+   "Coalition “Your Macedonia” VMRO-DMPNE": "Your Macedonia"
   }
  },
  "severna_makedonija/sobranie_pratenici_seats": {
@@ -17860,6 +18061,28 @@
    "Španielske kráľovstvo": "Spain",
    "Švajčiarska konfederácia": "Switzerland",
    "Švédske kráľovstvo": "Sweden"
+  }
+ },
+ "srbija/rik_parliament2026": {
+  "national_election": {
+   "USAME ZUKORLIĆ (SPP) POKRET ZA UJEDINJENJE / УСАМЕ ЗУКОРЛИЋ (СПП) ПОКРЕТ ЗА УЈЕДИЊЕЊЕ": "SPP",
+   "VAJDASÁGI MAGYAR SZÖVETSÉG – DR. PÁSZTOR BÁLINT – САВЕЗ ВОЈВОЂАНСКИХ МАЂАРА – ДР БАЛИНТ ПАСТОР": "VAJDASÁGI MAGYAR SZÖVETSÉG – DR. PÁSZTOR BÁLINT – SAVEZ VOJVOĐANSKIH MAĐARA – DR BALINT PASTOR",
+   "ЋАЛЕ ОВО ЈЕ ЗА ТЕБЕ – ПЕТАР ЂУРИЋ – ПРЕМИЈЕР СРБИЈЕ": "ĆALE OVO JE ZA TEBE – PETAR ĐURIĆ – PREMIJER SRBIJE",
+   "АЛЕКСАНДАР ВУЧИЋ – УЈЕДИЊЕНА СРБИЈА": "ALEKSANDAR VUČIĆ – UJEDINJENA SRBIJA",
+   "АУТЕНТИЧНА ДЕСНИЦА – ДР МИЛОШ ЈОВАНОВИЋ (НОВИ ДСС – МОНАРХИСТИ – СРПСКА КОАЛИЦИЈА НАДА – НАЦИОНАЛНО ДЕМОКРАТСКА АЛТЕРНАТИВА – НОВА ДЕМОКРАТСКА СТРАНКА СРБИЈЕ – ПОКРЕТ ЗА КРАЉЕВИНУ СРБИЈУ) – ОДВАЖНО СРПСКИ!": "AUTENTIČNA DESNICA – DR MILOŠ JOVANOVIĆ (NOVI DSS – MONARHISTI – SRPSKA KOALICIJA NADA – NACIONALNO DEMOKRATSKA ALTERNATIVA – NOVA DEMOKRATSKA STRANKA SRBIJE – POKRET ZA KRALJEVINU SRBIJU) – ODVAŽNO SRPSKI!",
+   "БИРАМ ПРАВДУ – БИРАМ БУДУЋНОСТ – КОАЛИЦИЈА СНАГА – ПРОФ. ДР ФЕРИД БУЛИЋ – ВАСИЛИОС ПРОВЕЛЕГГИОС – СТРАНКА БУДУЋНОСТИ И РАЗВОЈА / STRANKA BUDUĆNOSTI I RAZVOJA – ГРАЂАНСКА СТРАНКА ГРКА СРБИЈЕ": "BIRAM PRAVDU – BIRAM BUDUĆNOST – KOALICIJA SNAGA – PROF. DR FERID BULIĆ – VASILIOS PROVELEGGIOS – STRANKA BUDUĆNOSTI I RAZVOJA / STRANKA BUDUĆNOSTI I RAZVOJA – GRAĐANSKA STRANKA GRKA SRBIJE",
+   "БОГОЉУБ КАРИЋ – ПОКРЕТ СНАГА СРБИЈЕ – БК": "BK",
+   "ВЛАДИМИР ГАЈИЋ – АЛТЕРНАТИВА ЗА СРБИЈУ – НАРОДНА СТРАНКА, БУНТ – ПРАВА СРБИЈА – БУНТ – НАСТОЯЩАЯ СЕРБИЯ": "BUNT",
+   "ЕВРОПСКА СРБИЈА – МАРИНИКА ТЕПИЋ – ЗДРАВКО ПОНОШ (СТРАНКА СЛОБОДЕ И ПРАВДЕ, СРБИЈА ЦЕНТАР – СРЦЕ, СОЛИДАРНОСТ – САМООДБРАНА – ОСЛОБОЂЕЊЕ)": "SRCE",
+   "ИВИЦА ДАЧИЋ – ФАКТОР СТАБИЛНОСТИ! (СОЦИЈАЛИСТИЧКА ПАРТИЈА СРБИЈЕ, „ЈЕДИНСТВЕНА СРБИЈА”, СОЦИЈАЛДЕМОКРАТСКА ПАРТИЈА СРБИЈЕ, „ЗЕЛЕНИ СРБИЈЕ”)": "IVICA DAČIĆ – FAKTOR STABILNOSTI! (SOCIJALISTIČKA PARTIJA SRBIJE, JEDINSTVENA SRBIJA, SOCIJALDEMOKRATSKA PARTIJA SRBIJE, ZELENI SRBIJE)",
+   "ЛИБЕРАЛНО ЗЕЛЕНА СТРАНКА – ЗА СЛОБОДНУ И ЧИСТИЈУ СРБИЈУ": "LIBERALNO ZELENA STRANKA – ZA SLOBODNU I ČISTIJU SRBIJU",
+   "МАЈКА СРБИЈА – ГРУДА": "GRUDA",
+   "РАСИМ ЉАЈИЋ – ЉУДСКИ (СДП – ЦДП)": "LJUDSKI",
+   "РУСКА СТРАНКА – СРБИЈА У БРИКСУ – СЛОБОДАН НИКОЛИЋ": "RUSKA STRANKA – SRBIJA U BRIKSU – SLOBODAN NIKOLIĆ",
+   "СДА САНЏАКА – ЧУВАРИ САНЏАКА SDA SANDŽAKA – ČUVARI SANDŽAKA": "SDA SANDŽAKA – ČUVARI SANDŽAKA",
+   "СТРАНКА РУСКО-СРПСКОГ ЈЕДИНСТВА – РУСИ И СРБИ БРАЋА ЗАУВЕК": "STRANKA RUSKO-SRPSKOG JEDINSTVA – RUSI I SRBI BRAĆA ZAUVEK",
+   "„АЛБАНСКА КОАЛИЦИЈА” – “KOALICIONI SHQIPTAR”": "ALBANSKA KOALICIJA – KOALICIONI SHQIPTAR",
+   "„СТУДЕНТСКА ЛИСТА – СТУДЕНТИ ПОБЕЂУЈУ”": "STUDENTSKA LISTA – STUDENTI POBEĐUJU"
   }
  },
  "srbija/rik_parliament2026_seats": {
@@ -18896,6 +19119,32 @@
    "West/Central Asian Language: West/Central Asian Language (all other)": "West/Central Asian Language: West/Central Asian Language (all other)"
   }
  },
+ "ukraine/cvk_rada2019": {
+  "national_election": {
+   "АГРАРНА ПАРТІЯ УКРАЇНИ": "AHRARNA PARTIIA UKRAINY",
+   "ПОЛІТИЧНА ПАРТІЯ \"ЄВРОПЕЙСЬКА СОЛІДАРНІСТЬ\"": "YEVROPEISKA SOLIDARNIST",
+   "ПОЛІТИЧНА ПАРТІЯ \"ВСЕУКРАЇНСЬКЕ ОБ’ЄДНАННЯ \"ФАКЕЛ\"": "VSEUKRAINSKE OBIEDNANNIA FAKEL",
+   "ПОЛІТИЧНА ПАРТІЯ \"ГОЛОС\"": "HOLOS",
+   "ПОЛІТИЧНА ПАРТІЯ \"ГРОМАДЯНСЬКА ПОЗИЦІЯ\"": "HROMADIANSKA POZYTSIIA",
+   "ПОЛІТИЧНА ПАРТІЯ \"НЕЗАЛЕЖНІСТЬ\"": "NEZALEZHNIST",
+   "ПОЛІТИЧНА ПАРТІЯ \"ОБ’ЄДНАННЯ \"САМОПОМІЧ\"": "OBIEDNANNIA SAMOPOMICH",
+   "ПОЛІТИЧНА ПАРТІЯ \"ОПОЗИЦІЙНА ПЛАТФОРМА – ЗА ЖИТТЯ\"": "OPOZYTSIINA PLATFORMA – ZA ZHYTTIA",
+   "ПОЛІТИЧНА ПАРТІЯ \"ОПОЗИЦІЙНИЙ БЛОК\"": "OPOZYTSIINYI BLOK",
+   "ПОЛІТИЧНА ПАРТІЯ \"ПАРТІЯ ЗЕЛЕНИХ УКРАЇНИ\"": "PARTIIA ZELENYKH UKRAINY",
+   "ПОЛІТИЧНА ПАРТІЯ \"ПАРТІЯ ШАРІЯ\"": "PARTIIA SHARIIA",
+   "ПОЛІТИЧНА ПАРТІЯ \"ПАТРІОТ\"": "PATRIOT",
+   "ПОЛІТИЧНА ПАРТІЯ \"РАДИКАЛЬНА ПАРТІЯ ОЛЕГА ЛЯШКА\"": "RADYKALNA PARTIIA OLEHA LIASHKA",
+   "ПОЛІТИЧНА ПАРТІЯ \"РУХ НОВИХ СИЛ МИХАЙЛА СААКАШВІЛІ\"": "RUKH NOVYKH SYL MYKHAILA SAAKASHVILI",
+   "ПОЛІТИЧНА ПАРТІЯ \"СИЛА І ЧЕСТЬ\"": "SYLA I CHEST",
+   "ПОЛІТИЧНА ПАРТІЯ \"СИЛА ЛЮДЕЙ\"": "SYLA LIUDEI",
+   "ПОЛІТИЧНА ПАРТІЯ \"СИЛА ПРАВА\"": "SYLA PRAVA",
+   "ПОЛІТИЧНА ПАРТІЯ \"СЛУГА НАРОДУ\"": "SLUHA NARODU",
+   "ПОЛІТИЧНА ПАРТІЯ \"СОЦІАЛЬНА СПРАВЕДЛИВІСТЬ\"": "SOTSIALNA SPRAVEDLYVIST",
+   "ПОЛІТИЧНА ПАРТІЯ \"УКРАЇНСЬКА СТРАТЕГІЯ ГРОЙСМАНА\"": "UKRAINSKA STRATEHIIA HROISMANA",
+   "ПОЛІТИЧНА ПАРТІЯ ВСЕУКРАЇНСЬКЕ ОБ’ЄДНАННЯ \"БАТЬКІВЩИНА\"": "BATKIVSHCHYNA",
+   "ПОЛІТИЧНА ПАРТІЯ ВСЕУКРАЇНСЬКЕ ОБ’ЄДНАННЯ \"СВОБОДА\"": "SVOBODA"
+  }
+ },
  "ukraine/cvk_rada2019_seats": {
   "parliament_seats": {
    "ПОЛІТИЧНА ПАРТІЯ \"ЄВРОПЕЙСЬКА СОЛІДАРНІСТЬ\"": "YEVROPEISKA SOLIDARNIST",
@@ -19084,6 +19333,19 @@
    "language of their nationality: the nations of India and Pakistan": "Language of own nationality: Peoples of India and Pakistan",
    "not stated (total minus the published mother tongues)": "Not stated (total minus the published mother tongues)",
    "other language": "Other language"
+  }
+ },
+ "wikidata/heads_of_government": {
+  "head_of_government_party": {
+   "Ensemble pour la République": "EPR",
+   "Lietuvos socialdemokratų partija": "LSDP"
+  }
+ },
+ "world/parlgov_cabinets": {
+  "government_parties": {
+   "FORZA ITALIA - BERLUSCONI PRESIDENTE - PPE": "FI-PPE",
+   "FRATELLI D'ITALIA": "FDI",
+   "LEGA - SALVINI PREMIER": "LEGA"
   }
  },
  "world/prw_regimes": {
