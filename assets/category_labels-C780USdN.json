@@ -16348,12 +16348,12 @@
  },
  "portugal/ine_icot2023_language": {
   "language_at_home": {
-   "Línguas faladas atualmente em casa (1ª língua): Línguas Europeias": "No Portuguese at home: european languages",
-   "Línguas faladas atualmente em casa (1ª língua): Línguas ou dialetos PALOP": "No Portuguese at home: pALOP languages or dialects",
-   "Línguas faladas atualmente em casa (1ª língua): Outras línguas": "No Portuguese at home: other languages",
+   "Línguas faladas atualmente em casa (1ª língua): Línguas Europeias": "No Portuguese at home: European languages",
+   "Línguas faladas atualmente em casa (1ª língua): Línguas ou dialetos PALOP": "No Portuguese at home: PALOP languages or dialects",
+   "Línguas faladas atualmente em casa (1ª língua): Outras línguas": "No Portuguese at home: Other languages",
    "Línguas faladas atualmente em casa, além de português": "Portuguese with a second language",
-   "Total menos os grupos publicados (só português em casa, não resposta e arredondamento)": "Portuguese only (total minus the published groups; includes non-response)",
-   "não fala português em casa, 1ª língua não indicada (total do bloco menos os grupos)": "No Portuguese at home: first language not stated"
+   "Total menos os grupos publicados (só português em casa, não resposta e arredondamento)": "Portuguese only",
+   "não fala português em casa, 1ª língua não indicada (total do bloco menos os grupos)": "No Portuguese at home: language not stated"
   }
  },
  "portugal/sgmai_ar2025": {
