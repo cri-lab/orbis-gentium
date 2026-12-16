@@ -128,6 +128,22 @@
    "Verds d'Andorra": "VA"
   }
  },
+ "andorra/estadistica_migration_timeline": {
+  "emigration_by_citizenship": {
+   "ALTRES": "OTHERS",
+   "ANDORRANA": "ANDORRAN",
+   "ESPANYOLA": "SPANISH",
+   "FREANCESA": "FRENCH",
+   "PORTUGUESA": "PORTUGUESE"
+  },
+  "immigration_by_citizenship": {
+   "ALTRES": "OTHER",
+   "ANDORRANA": "ANDORRAN",
+   "ESPANYOL": "SPANISH",
+   "FRANCESA": "FRENCH",
+   "PORTUGUESA": "PORTUGUESE"
+  }
+ },
  "andorra/estadistica_poblacio": {
   "citizenship_country": {
    "ALEMANYS": "German",
@@ -12037,6 +12053,27 @@
    "Vaterländische Union (VU)": "VU"
   }
  },
+ "liechtenstein/statistik_migration_timeline": {
+  "emigration_by_citizenship": {
+   "Afrika": "Africa",
+   "Amerika": "America",
+   "Asien": "Asia",
+   "EWR": "EEA",
+   "Ozeanien": "Oceania",
+   "Schweiz": "Switzerland",
+   "Übriges Europa": "Rest of Europe"
+  },
+  "immigration_by_citizenship": {
+   "Afrika": "Africa",
+   "Amerika": "America",
+   "Asien": "Asia",
+   "EWR": "EEA",
+   "Ozeanien": "Oceania",
+   "Schweiz": "Switzerland",
+   "Staatenlos": "Stateless",
+   "Übriges Europa": "Rest of Europe"
+  }
+ },
  "liechtenstein/statistik_timeline": {
   "citizenship_group": {
    "Drittstaaten": "Third countries",
@@ -17021,6 +17058,22 @@
    "Справедливая Россия": "Spravedlivaya Rossiya",
    "Сталинский блок — за СССР": "SSSR",
    "Яблоко": "Yabloko"
+  }
+ },
+ "russia/rosstat_migration_timeline": {
+  "emigration_by_citizenship": {
+   "Граждане России": "Citizens of Russia",
+   "Гражданство не указано": "Citizenship not stated",
+   "Иностранные граждане других зарубежных стран": "Foreign citizens of other countries",
+   "Иностранные граждане стран СНГ": "Foreign citizens of CIS countries",
+   "Лица без гражданства": "Stateless persons"
+  },
+  "immigration_by_citizenship": {
+   "Граждане России": "Citizens of Russia",
+   "Гражданство не указано": "Citizenship not stated",
+   "Иностранные граждане других зарубежных стран": "Foreign citizens of other countries",
+   "Иностранные граждане стран СНГ": "Foreign citizens of CIS countries",
+   "Лица без гражданства": "Stateless persons"
   }
  },
  "russia/rosstat_vpn2002_timeline": {
