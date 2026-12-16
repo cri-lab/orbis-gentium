@@ -47194,6 +47194,7 @@
   "low_color": "#dcd7c9",
   "min_mix": 0.55
  },
+ "not_published_color": "#5d636a",
  "source_nations": {
   "albania": "albania",
   "andorra": "andorra",
@@ -47299,5 +47300,13 @@
    "W": "wales"
   },
   "ukraine": "ukraine"
+ },
+ "stripes": {
+  "min_contrast": 1.7,
+  "opacity": [
+   0.9,
+   1.0
+  ],
+  "vote_opacity": 0.9
  }
 }
