@@ -49557,20 +49557,20 @@
     10
    ],
    "gain": [
-    "#b7cfc8",
-    "#88b1a7",
-    "#5b9186",
-    "#386f65"
+    "#c9c2dc",
+    "#a69bc6",
+    "#8173ad",
+    "#5d4d8f"
    ],
    "keys": [
     "migration__net_migration",
     "migration__net_internal_migration"
    ],
    "loss": [
-    "#d9ccad",
-    "#c3a978",
-    "#a2854c",
-    "#7d6532"
+    "#f0dba8",
+    "#e6c36e",
+    "#d6a73c",
+    "#b98a1e"
    ],
    "neutral": "#dedad0"
   }
