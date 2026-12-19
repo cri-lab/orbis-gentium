@@ -6700,6 +6700,24 @@
    "SLOVENSKA DEMOKRATSKA STRANKA - SDS": "SDS"
   }
  },
+ "eslovenia/surs_birth_2005_2010_timeline": {
+  "country_of_birth": {
+   "Avstrija": "Austria",
+   "Bosna in Hercegovina": "Bosnia in Herzegovina",
+   "Druge evropske države": "other European countries",
+   "Francija": "France",
+   "Hrvaška": "Croatia",
+   "Italija": "Italy",
+   "NEEVROPSKE DRŽAVE": "NON EUROPEAN COUNTRIES",
+   "Nemčija": "Germany",
+   "Neznano": "Unknown",
+   "Ostale članice EU": "Other EU members",
+   "Slovenija": "Slovenia",
+   "Srbija": "Serbia",
+   "Srbija in Črna gora": "Serbia and Montenegro",
+   "Črna gora": "Montenegro"
+  }
+ },
  "eslovenia/surs_birth_regions_timeline": {
   "country_of_birth": {
    "Bosna in Hercegovina": "Bosnia and Herzegovina",
@@ -9268,6 +9286,11 @@
   "parliament_seats": {
    "Eesti Konservatiivne Rahvaerakond": "EKRE",
    "Sotsiaaldemokraatlik Erakond": "SDE"
+  }
+ },
+ "europa/ec_eurobarometer393_timeline": {
+  "religion": {
+   "DK": "Don't know"
   }
  },
  "europa/euned_national": {
@@ -12143,6 +12166,72 @@
    "Vaišnavu": "Vaishnava (autonomous congregations)",
    "Vasarsvētku (autonomās)": "Pentecostal (autonomous congregations)",
    "Vecticībnieku": "Old Believers (autonomous congregations)",
+   "Vācu evaņģēliski luteriskā Baznīca Latvijā": "German Evangelical Lutheran Church in Latvia"
+  }
+ },
+ "latvija/tm_religious_organisations_timeline": {
+  "religious_organisation_members": {
+   "Anglikāņu": "Anglican (autonomous congregations)",
+   "Apustuļu": "Apostolic (autonomous congregations)",
+   "Augsburgas ticības apliecības luterāņu": "Lutheran of the Augsburg Confession (autonomous congregations)",
+   "Bahaiešu": "Baháʼí (autonomous congregations)",
+   "Baptistu": "Baptist (autonomous congregations)",
+   "Baptistu (draudzes ārpus baptistu savienības)": "Baptist (outside the Baptist union) (autonomous congregations)",
+   "Branhamistu": "Branhamite (autonomous congregations)",
+   "Budistu": "Buddhist (autonomous congregations)",
+   "Dievturi": "Dievturi (autonomous congregations)",
+   "Evaņģēliskie Mesijas sekotāji": "Evangelical followers of the Messiah (autonomous congregations)",
+   "Evaņģēlisko kristiešu": "Evangelical Christians (autonomous congregations)",
+   "Evaņģēlisko kristiešu Baznīca \"Jaunā Paaudze\"": "Church of Evangelical Christians \"New Generation\"",
+   "Evaņģēliskās ticības draudžu Centrs \"Dzīvības Avots\"": "Centre of Christian Congregations of the Evangelical Faith \"Source of Life\"",
+   "Evaņģēliskās ticības kristiešu": "Christians of the Evangelical Faith (autonomous congregations)",
+   "Hernhūtieši": "Moravian Brethren (Herrnhut) (autonomous congregations)",
+   "Hinduistu": "Hindu (autonomous congregations)",
+   "Jaunā Paaudze": "Evangelical Christians \"New Generation\" (autonomous congregations)",
+   "Jehovas liecinieku draudžu savienība": "Union of Congregations of Jehovah's Witnesses",
+   "Jūdaistu (Mozus ticīgo)": "Jewish (autonomous congregations)",
+   "Katoļu autonomās draudzes": "Catholic (autonomous congregations)",
+   "Kristīgā Zinātne": "Christian Science (autonomous congregations)",
+   "Latvijas Apvienotā Metodistu Baznīca": "United Methodist Church of Latvia",
+   "Latvijas Baptistu draudžu savienība": "Union of Baptist Churches in Latvia",
+   "Latvijas Dievturu Sadraudze": "Latvian Dievturi Community",
+   "Latvijas Jaunapustuliskā Baznīca": "New Apostolic Church of Latvia",
+   "Latvijas Pareizticīgā Autonomā Baznīca Konstantinopoles Patriarhāta jurisdikcijā": "Latvian Orthodox Autonomous Church (Ecumenical Patriarchate of Constantinople)",
+   "Latvijas Pareizticīgā Baznīca": "Latvian Orthodox Church",
+   "Latvijas Vasarsvētku Draudžu Centrs": "Centre of Pentecostal Congregations of Latvia",
+   "Latvijas Vecticībnieku Pomoras Baznīca": "Old Believers Pomorian Church of Latvia",
+   "Latvijas evaņģēliski luteriskā Baznīca": "Evangelical Lutheran Church of Latvia",
+   "Luterāņu autonomās draudzes": "Lutheran (autonomous congregations)",
+   "Mozus ticīgie (ebreju draudzes, jūdaisti)": "Jewish (autonomous congregations)",
+   "Musulmaņu": "Muslim (autonomous congregations)",
+   "Pareizticīgo (autonomo)": "Orthodox (autonomous congregations)",
+   "Pestīšanas Armija": "Salvation Army (autonomous congregations)",
+   "Presbiterāņu": "Presbyterian (autonomous congregations)",
+   "Protestanti": "Protestant (autonomous congregations)",
+   "Pēdējo dienu Svēto (mormoņu)": "Latter-day Saints (Mormons) (autonomous congregations)",
+   "ROMAS KATOĻU BAZNĪCAS JELGAVAS DIECĒZE": "Roman Catholic Church, Diocese of Jelgava",
+   "ROMAS KATOĻU BAZNĪCAS LIEPĀJAS DIECĒZE": "Roman Catholic Church, Diocese of Liepāja",
+   "ROMAS KATOĻU BAZNĪCAS RĒZEKNES – AGLONAS DIECĒZES": "Roman Catholic Church, Diocese of Rēzekne-Aglona",
+   "Reformāt": "Reformed (autonomous congregations)",
+   "Reformāti": "Reformed (autonomous congregations)",
+   "Romas Katoļu baznīca Latvijā": "Roman Catholic Church",
+   "Romas Katoļu baznīca Latvijā (Liepājas diecēze, Rēzeknes – Aglonas diecēze, Rīgas arhidiecēze, Jelgavas diecēze)": "Roman Catholic Church",
+   "RĪGAS METROPOLIJAS ROMAS KATOĻU KŪRIJA": "Roman Catholic Church, Metropolitan Curia of Riga",
+   "Rīgas ebreju reliģiskā draudze": "Riga Jewish Religious Community",
+   "Rīgas ebreju reliģiskā draudze (ar savienības tiesībām)": "Riga Jewish Religious Community",
+   "Senaustrumu apustuļu": "Ancient Church of the East (autonomous congregations)",
+   "Septītās Dienas Adventistu Latvijas draudžu savienība": "Seventh-day Adventist Union of Latvian Congregations",
+   "Septītās dienas adventistu": "Seventh-day Adventist (autonomous congregations)",
+   "Sikhisms": "Sikh (autonomous congregations)",
+   "Starptautiskās Dieva draudzes Latvijas Vasarsvētku draudžu apvienība": "Church of God International, Association of Latvian Pentecostal Congregations",
+   "Starptautiskās Krišnas Apziņas biedrības Latvijas savienība": "International Society for Krishna Consciousness, Latvian Union",
+   "Sūkjo Mahikari": "Sukyo Mahikari (autonomous congregations)",
+   "Vasarsvētku": "Pentecostal (autonomous congregations)",
+   "Vecticībnieki": "Old Believers (autonomous congregations)",
+   "Vecticībnieku": "Old Believers (autonomous congregations)",
+   "Visarioniešu": "Church of the Last Testament (Vissarionites) (autonomous congregations)",
+   "Visarioniešu (pēdējās derības)": "Church of the Last Testament (Vissarionites) (autonomous congregations)",
+   "Visarionoviešu": "Church of the Last Testament (Vissarionites) (autonomous congregations)",
    "Vācu evaņģēliski luteriskā Baznīca Latvijā": "German Evangelical Lutheran Church in Latvia"
   }
  },
@@ -18307,11 +18396,24 @@
    "Партия прямой демократии": "Pryamoy demokratii"
   }
  },
+ "saint_pierre_miquelon/undata_census2015_citizenship_timeline": {
+  "citizenship": {
+   "Citizen": "French citizens",
+   "Foreigner/Non-citizen": "Foreign citizens"
+  }
+ },
  "san_marino/enwiki_elections_timeline": {
   "national_election": {
    "Coalition votes – Libera/PS – PSD": "PSD",
    "Partito Democratico Cristiano Sammarinese": "PDCS",
    "Sinistra Unita": "SU"
+  }
+ },
+ "san_marino/statistica_bollettino_timeline": {
+  "citizenship_country": {
+   "Altri": "Other",
+   "Italiani": "Italian",
+   "Sammarinesi": "Sammarinese"
   }
  },
  "san_marino/statistica_cittadinanza": {
@@ -20077,6 +20179,20 @@
    "Percentage of population who are ethnic minority not UK national": "Ethnic minority, not UK national",
    "Percentage of population who are white UK national": "White, UK national",
    "Percentage of population who are white not UK national": "White, not UK national"
+  },
+  "country_of_birth_aps": {
+   "Percentage of population who are ethnic minority UK born": "Ethnic minority, UK born",
+   "Percentage of population who are ethnic minority not UK born": "Ethnic minority, not UK born",
+   "Percentage of population who are white UK born": "White, UK born",
+   "Percentage of population who are white not UK born": "White, not UK born"
+  },
+  "ethnicity_aps": {
+   "% of white - aged 16+": "White",
+   "Percentage of population aged 16+ who are Black or Black British": "Black or Black British",
+   "Percentage of population aged 16+ who are Indian": "Indian",
+   "Percentage of population aged 16+ who are Pakistani/Bangladeshi": "Pakistani or Bangladeshi",
+   "Percentage of population aged 16+ who are mixed ethnic group": "Mixed ethnic group",
+   "Percentage of population aged 16+ who are of other ethnic group": "Other ethnic group"
   }
  },
  "uk/nomis_census1991_timeline": {
@@ -21839,8 +21955,11 @@
  "wikipedia/parliament_elections_timeline": {
   "parliament_seats": {
    "A Just Russia": "Spravedlivaya Rossiya — Za pravdu",
+   "Albanian Alternative": "Albanska Alternativa",
    "Albanian Ashkali Democratic Party of Kosovo": "PDASHK",
    "Albanian Christian Democratic Party of Kosovo": "PSHDK",
+   "Albanian Coalition \"Perspective\"": "Perspective",
+   "Albanian List (DSCG–AA)": "DSCG–AA",
    "Albanian National Front Party": "PBKS",
    "All Armenian Labour Party": "HAK",
    "All-Russian Socio-Political Movement \"Spiritual Heritage\"": "Spiritual Heritage",
@@ -21870,6 +21989,7 @@
    "Bosnian-Herzegovinian Initiative": "BI",
    "Bright Armenia": "Lusavor Hayastan",
    "Centre Democrats": "Movimento dei Democratici di Centro",
+   "Centre Party": "Miðflokkurin",
    "Christian Democratic Party of Albania": "PKD",
    "Christian-Democratic People's Party": "PPCD",
    "Citizen Option for Macedonia coalition": "GOMC",
@@ -21905,6 +22025,7 @@
    "Democratic People's Union": "DNZ",
    "Democratic Renewal": "RD",
    "Democratic Renewal of Macedonia": "DOM",
+   "Democratic Socialist Left (SU–PR–LabDem)": "Sinistra Socialista Democratica (SU–PR–LabDem)",
    "Democratic Union for Integration": "DUI",
    "Democratic Union for Revival": "DAK",
    "Democrats for Andorra": "DA",
@@ -21921,6 +22042,7 @@
    "Forward Ukraine! (KDS–UKDP)": "KDS–UKDP",
    "Free List": "Freie Liste",
    "Future Republic": "Repubblica Futura",
+   "Future Republic (AP–UR)": "Repubblica Futura (AP–UR)",
    "Georgian Dream": "Kartuli otsneba — demokratiuli sakartvelo",
    "Georgian Labour Party": "SLP",
    "HDZ–HSS–HKDU–HSP AS–HSP BA": "HAB",
@@ -21939,7 +22061,9 @@
    "Liberal Party": "Partidul Liberal",
    "Liberal Party of Andorra": "LA",
    "Liberal Party of Kosovo": "Partia Liberale e Kosovës",
+   "Liberals and Bosniak Party": "Liberals and Bošnjačka stranka",
    "Lytvyn Bloc": "Blok Lytvyna",
+   "Movement for Changes": "Pokret za promjene",
    "Movement of Democratic Action": "Pokret demokratske akcije",
    "My Step Alliance": "«Im kayly» dashink",
    "National Democratic Group": "AND",
@@ -21956,6 +22080,7 @@
    "New Democratic Party": "Nova demokratska stranka",
    "New Kosovo Alliance": "Aleanca Kosova e Re",
    "New People": "Novyye lyudi",
+   "New Serb Democracy": "Nova srpska demokratija",
    "New Social Democratic Party": "NSDP",
    "New Socialist Party": "Nuovo Partito Socialista",
    "Opposition Bloc": "Opozytsiinyi blok",
@@ -21986,7 +22111,7 @@
    "People's Front": "Narodnyi front",
    "People's Movement of Kosovo": "LPK",
    "People's Movement of Ukraine": "NRU",
-   "People's Party": "Narodna partiia",
+   "People's Party": "Hin føroyski fólkaflokkurin",
    "Popular Alliance": "Alleanza Popolare",
    "Positive Montenegro": "Pozitivna Crna Gora",
    "Priorité Monaco": "Primo !",
@@ -22015,6 +22140,7 @@
    "Sammarinese Socialist Party": "Partito Socialista Sammarinese",
    "Sammarinese Union of Moderates": "Unione Sammarinese dei Moderati",
    "Serb Democratic Party of Kosovo and Metohija": "SDSKiM",
+   "Serb List": "Lista Serbe",
    "Serbian List for Kosovo and Metohija": "LSKM",
    "So that We Live Better": "STWLB",
    "Social Democracy Party of Albania": "Partia Demokracia Sociale",
@@ -22022,6 +22148,7 @@
    "Social Democratic Party": "PS",
    "Social Democratic Party of Albania": "PSDS",
    "Social Democratic Party of Montenegro": "SDPCG",
+   "Social Democratic Party of Popular Accord": "SDPNZ",
    "Social Democratic Party of Ukraine (united)": "SDPU",
    "Social Democratic Union of Macedonia": "SDSM",
    "Social Democrats of Montenegro": "SDCG",
@@ -22042,6 +22169,7 @@
    "Tsarukyan Alliance": "Tsarrukyan dashink",
    "Turkish Democratic Party of Kosovo": "PDTK",
    "Ukrainian Democratic Alliance for Reform": "UDAR",
+   "Union Party": "Sambandsflokkurin",
    "Union for Monaco": "Union Monégasque",
    "Union for the Republic": "Unione per la Repubblica",
    "Union of Citizens of Georgia": "Sakartvelos mokalaketa kavshiri",
