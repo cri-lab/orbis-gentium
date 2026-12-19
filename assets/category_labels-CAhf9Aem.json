@@ -6872,6 +6872,12 @@
    "evangeličanska in druge protestantske": "Evangelical and other Protestant"
   }
  },
+ "eslovenia/surs_citizenship_lau": {
+  "citizenship_group": {
+   "Državljani Republike Slovenije": "Citizens of the Republic of Slovenia",
+   "Tuji državljani": "Foreign citizens"
+  }
+ },
  "eslovenia/surs_foreign_born_lau": {
   "foreign_born_country_of_birth": {
    "Druge evropske države": "Other European countries",
@@ -10887,6 +10893,16 @@
    "Nepoznato": "Unknown",
    "Strano": "Foreign"
   },
+  "country_of_birth": {
+   "Bosna i Hercegovina": "Bosnia and Herzegovina",
+   "Makedonija": "Macedonia",
+   "Nepoznato": "Unknown",
+   "Njemačka": "Germany",
+   "Rođeni u Republici Hrvatskoj": "Born in the Republic of Croatia",
+   "Slovenija": "Slovenia",
+   "Srbija": "Serbia",
+   "ostale zemlje": "Other countries"
+  },
   "ethnicity": {
    "Albanci": "Albanians",
    "Austrijanci": "Austrians",
@@ -10972,6 +10988,11 @@
   },
   "head_of_government_party": {
    "HRVATSKA DEMOKRATSKA ZAJEDNICA - HDZ, HRVATSKA SOCIJALNO - LIBERALNA STRANKA - HSLS, HRVATSKA DEMOKRŠĆANSKA STRANKA - HDS, HRVATSKA NARODNA STRANKA - LIBERALNI DEMOKRATI - HNS, HRVATSKA STRANKA UMIROVLJENIKA - HSU": "HDZ"
+  }
+ },
+ "island/hagstofa_immigrants_municipal": {
+  "migration_background": {
+   "Immigrants": "Immigrants (first and second generation)"
   }
  },
  "island/hagstofa_origin": {
@@ -13267,6 +13288,11 @@
   }
  },
  "magyarorszag/ksh_census2022": {
+  "citizenship_group": {
+   "EU-tagország": "EU foreign national",
+   "EU-tagországon kívüli": "Non-EU foreign national",
+   "Magyar állampolgár": "Citizen of Hungary"
+  },
   "ethnicity": {
    "Bolgár nemzetiségű": "Bulgarian",
    "Cigány (roma) nemzetiségű": "Gipsy (Romani)",
@@ -13587,6 +13613,13 @@
    "Staroveri (Ortodoxă Rusă de rit vechi)": "Old Believers (Russian Old-Rite Orthodox)"
   }
  },
+ "moldova/bns_rpl2024_birth": {
+  "country_of_birth_group": {
+   "Nu au declarat locul nașterii": "Did not declare place of birth (total minus declared)",
+   "Născute în Republica Moldova": "Born in the Republic of Moldova",
+   "Născute în altă țară": "Born in another country"
+  }
+ },
  "moldova/bns_rpl2024_migration": {
   "citizenship_country": {
    "Italia": "Italy",
@@ -13691,6 +13724,11 @@
    "Portugaise": "Portuguese",
    "Suisse": "Swiss",
    "U.S.A.": "American"
+  },
+  "country_of_birth": {
+   "Autres": "Other",
+   "MONACO": "Monaco",
+   "Non renseigné": "Not stated"
   }
  },
  "monaco/census2008_timeline": {
@@ -13707,6 +13745,12 @@
    "Portugaise": "Portuguese",
    "Suisse": "Swiss",
    "U.S.A.": "American"
+  },
+  "country_of_birth": {
+   "Autres": "Other",
+   "Italie": "Italy",
+   "MONACO": "Monaco",
+   "Non renseigné": "Not stated"
   }
  },
  "monaco/enwiki_elections_timeline": {
@@ -14257,6 +14301,11 @@
    "Partij voor de Dieren": "PVDD",
    "SP (Socialistische Partij)": "SP",
    "Staatkundig Gereformeerde Partij (SGP)": "SGP"
+  }
+ },
+ "norge/ssb_07109": {
+  "foreign_born_country_of_birth": {
+   "Uoppgitt": "Not stated"
   }
  },
  "norge/ssb_church_dioceses_timeline": {
@@ -18578,6 +18627,11 @@
   }
  },
  "slovensko/susr_census2021": {
+  "country_of_birth_group": {
+   "nezistené": "not found out",
+   "obyvatelia narodení mimo SR": "inhabitants born abroad",
+   "obyvatelia narodení v SR": "inhabitants born in Slovak Republic"
+  },
   "ethnicity": {
    "albánska": "Albanian",
    "anglická": "English",

@@ -180,11 +180,11 @@
   },
   "home": {
    "color": "#c5b99e",
-   "label": "Born in / citizen of the reporting country"
+   "label": "Born in / citizen of the country itself"
   },
   "home_elsewhere": {
    "color": "#9fa983",
-   "label": "Born elsewhere in the reporting country"
+   "label": "Born elsewhere in the same country"
   },
   "nation": {
    "color": "linear-gradient(90deg, #ab5052 0% 25%, #495d9b 25% 50%, #b4a25f 50% 75%, #57955f 75% 100%)",
@@ -10352,26 +10352,39 @@
   },
   "culture__citizenship_group": {
    "colors": {
+    "Africa": "#936749",
+    "America": "#9367a5",
     "Apatrides": "#8e8e8e",
+    "Asia": "#935a45",
     "Cypriots": "#c19f9a",
     "Cypriots *": "#c19f9a",
+    "Denmark": "#b78465",
     "Deutschland": "#788291",
     "Drittstaaten": "#3d8165",
+    "Državljani Republike Slovenije": "#6697a1",
+    "EU-tagország": "#9eaeca",
+    "EU-tagországon kívüli": "#3d8165",
     "EU27 countries (from 2020) except reporting country": "#8ea0c2",
     "EU27-Land (EU_2020)": "#9ec1ca",
     "EWR": "#8eb7c2",
     "Foreign country and stateless": "#3d8181",
+    "Foreign national, not itemized (EU / non-EU)": "#3b707e",
     "Liechtenstein": "#5f71a6",
     "Luxembourgeoise": "#90a5be",
+    "Magyar állampolgár": "#a37858",
     "Non Cypriots": "#4da3a3",
     "Non European Union citizens": "#4d7fa3",
     "Non-EU27 countries (from 2020) nor reporting country": "#479876",
+    "Nordics": "#83a3bc",
+    "Oceania": "#4c9568",
     "Other European Union citizens": "#8196bb",
     "Reporting country": "#c5b99e",
+    "Rest of Europe": "#918ec2",
     "Schweiz": "#bc7c7c",
     "Sonstige Welt": "#4da37f",
     "Sonstiges Europa": "#6da2b0",
     "Stateless": "#8e8e8e",
+    "Tuji državljani": "#3b5a7e",
     "Étrangère (UE-27)": "#716db0",
     "Étrangère (non UE-27)": "#3b627e",
     "Ελλάδα(1)": "#76aabe",
@@ -10403,26 +10416,39 @@
     "Χώρες Λοιπής Ευρώπης": "europe"
    },
    "family": {
+    "Africa": "africa",
+    "America": "americas",
     "Apatrides": "status_other",
+    "Asia": "asia",
     "Cypriots": "nation",
     "Cypriots *": "nation",
+    "Denmark": "nation",
     "Deutschland": "nation",
     "Drittstaaten": "status_foreign",
+    "Državljani Republike Slovenije": "nation",
+    "EU-tagország": "europe",
+    "EU-tagországon kívüli": "status_foreign",
     "EU27 countries (from 2020) except reporting country": "europe",
     "EU27-Land (EU_2020)": "europe",
     "EWR": "europe",
     "Foreign country and stateless": "status_foreign",
+    "Foreign national, not itemized (EU / non-EU)": "status_foreign",
     "Liechtenstein": "nation",
     "Luxembourgeoise": "nation",
+    "Magyar állampolgár": "nation",
     "Non Cypriots": "status_foreign",
     "Non European Union citizens": "status_foreign",
     "Non-EU27 countries (from 2020) nor reporting country": "status_foreign",
+    "Nordics": "europe",
+    "Oceania": "oceania",
     "Other European Union citizens": "europe",
     "Reporting country": "home",
+    "Rest of Europe": "europe",
     "Schweiz": "nation",
     "Sonstige Welt": "status_foreign",
     "Sonstiges Europa": "europe",
     "Stateless": "status_other",
+    "Tuji državljani": "status_foreign",
     "Étrangère (UE-27)": "europe",
     "Étrangère (non UE-27)": "status_foreign",
     "Ελλάδα(1)": "nation",
@@ -10439,7 +10465,8 @@
     "Not published (not in the citizenship rows)",
     "Not stated",
     "Sonstige",
-    "Unknown"
+    "Unknown",
+    "Not published (confidential)"
    ]
   },
   "culture__country_of_birth": {
@@ -10562,7 +10589,7 @@
     "Europe: Lithuania": "#ab9561",
     "Europe: Non-EU countries - All other non-EU countries": "#8eb7c2",
     "Europe: Other EU Countries": "#6d94b0",
-    "Europe: Other EU countries": "#6d94b0",
+    "Europe: Other EU countries": "#7298b3",
     "Europe: Other Europe: Accession countries April 2001 to March 2011: Czech Republic": "#b6b665",
     "Europe: Other Europe: Accession countries April 2001 to March 2011: Hungary": "#a37858",
     "Europe: Other Europe: Accession countries April 2001 to March 2011: Latvia": "#a4616c",
@@ -10595,7 +10622,7 @@
     "Europe: Spain (including Canary Islands)": "#b1b45f",
     "Europe: United Kingdom": "#ab5052",
     "Europe: United Kingdom: England": "#ab5052",
-    "Europe: United Kingdom: Northern Ireland": "#863f41",
+    "Europe: United Kingdom: Northern Ireland": "#4d798f",
     "Europe: United Kingdom: Scotland": "#d6cda8",
     "Europe: United Kingdom: UK part not specified": "#b28e7f",
     "Europe: United Kingdom: Wales": "#985473",
@@ -10731,7 +10758,7 @@
     "North America, Central America and Caribbean: United States": "#8aacc8",
     "North Korea": "#8c7cad",
     "North Macedonia": "#b48c61",
-    "Northern Ireland": "#863f41",
+    "Northern Ireland": "#4d798f",
     "Norway": "#7a3e47",
     "Old Commonwealth": "#417b3e",
     "Oman": "#aa6850",
@@ -12467,6 +12494,7 @@
     "Lõuna-Korea": "#8c7cad",
     "MALTA": "#c7c7c7",
     "MOLDOVA": "#ab805b",
+    "MONACO": "#b86871",
     "Macao": "#cc92b4",
     "Macao [CHN]": "#cc92b4",
     "Macau": "#cc92b4",
@@ -12627,7 +12655,7 @@
     "North Macedonia": "#b48c61",
     "Northern Africa": "#af995f",
     "Northern Europe": "#83a9bc",
-    "Northern Ireland": "#863f41",
+    "Northern Ireland": "#4d798f",
     "Noruega": "#7a3e47",
     "Norvegia": "#7a3e47",
     "Norvegija": "#7a3e47",
@@ -12855,6 +12883,7 @@
     "Roumanie": "#d5bea6",
     "Royaume-Uni": "#ab5052",
     "Rođeni na području Republike Hrvatske - svega": "#c38ca9",
+    "Rođeni u Republici Hrvatskoj": "#c38ca9",
     "Rođeni u Republici Hrvatskoj, svega": "#c38ca9",
     "Ruanda": "#7d443e",
     "Rumanía": "#d5bea6",
@@ -15749,6 +15778,7 @@
     "Lõuna-Korea": "nation",
     "MALTA": "nation",
     "MOLDOVA": "nation",
+    "MONACO": "nation",
     "Macao": "nation",
     "Macao [CHN]": "nation",
     "Macau": "nation",
@@ -16137,6 +16167,7 @@
     "Roumanie": "nation",
     "Royaume-Uni": "nation",
     "Rođeni na području Republike Hrvatske - svega": "nation",
+    "Rođeni u Republici Hrvatskoj": "nation",
     "Rođeni u Republici Hrvatskoj, svega": "nation",
     "Ruanda": "africa",
     "Rumanía": "nation",
@@ -16671,7 +16702,9 @@
     "Территория не указана",
     "არ არის მითითებული",
     "არაა მითითებული დაბადების ადგილი",
-    "სხვა"
+    "სხვა",
+    "Autres",
+    "Non renseigné"
    ]
   },
   "culture__country_of_birth_aps": {
@@ -16898,6 +16931,8 @@
     "Native": "#b28e7f",
     "Non-EU countries (aggregate changing according to the context)": "#4d7fa3",
     "Non-EU27 countries (from 2020) nor reporting country": "#479876",
+    "Născute în Republica Moldova": "#ab805b",
+    "Născute în altă țară": "#4da3a3",
     "Other CIS Countries": "#3b7e7e",
     "Other Countries": "#3d6581",
     "Other EU countries": "#716db0",
@@ -16910,7 +16945,9 @@
     "Sonstiges Europa": "#9ec1ca",
     "Syrian Arab Republic": "#b5a083",
     "Ukraine": "#898941",
-    "Yerevan": "#acb27f"
+    "Yerevan": "#acb27f",
+    "obyvatelia narodení mimo SR": "#3b7e7e",
+    "obyvatelia narodení v SR": "#90a2c6"
    },
    "continent": {
     "Autres pays de l'UE-27": "europe",
@@ -16944,6 +16981,8 @@
     "Native": "home",
     "Non-EU countries (aggregate changing according to the context)": "status_foreign",
     "Non-EU27 countries (from 2020) nor reporting country": "status_foreign",
+    "Născute în Republica Moldova": "nation",
+    "Născute în altă țară": "status_foreign",
     "Other CIS Countries": "status_foreign",
     "Other Countries": "status_foreign",
     "Other EU countries": "europe",
@@ -16956,7 +16995,9 @@
     "Sonstiges Europa": "europe",
     "Syrian Arab Republic": "nation",
     "Ukraine": "nation",
-    "Yerevan": "home"
+    "Yerevan": "home",
+    "obyvatelia narodení mimo SR": "status_foreign",
+    "obyvatelia narodení v SR": "nation"
    },
    "residual": [
     "Autre",
@@ -16965,7 +17006,9 @@
     "Ohne Angabe",
     "Others",
     "Sonstige",
-    "Unknown"
+    "Unknown",
+    "Nu au declarat locul nașterii",
+    "nezistené"
    ]
   },
   "culture__country_of_birth_migration_status": {
@@ -18064,7 +18107,7 @@
     "North American, n.o.s.": "#979797",
     "Northern European origins, n.i.e.": "#b7b7af",
     "Northern European, n.o.s.": "#a7a7a7",
-    "Northern Irish": "#863f41",
+    "Northern Irish": "#4d798f",
     "Norwegian": "#7a3e47",
     "Norwegian - Total responses": "#7a3e47",
     "Nova Scotian": "#a7a7a7",
@@ -22387,6 +22430,7 @@
   "culture__foreign_born_country_of_birth": {
    "colors": {
     "Afghanistan": "#877856",
+    "Africa": "#936749",
     "Albania": "#743c3c",
     "Algeria": "#5c7747",
     "American Samoa": "#a09595",
@@ -22397,6 +22441,7 @@
     "Argentina": "#a1cdd3",
     "Armenia": "#b27c5c",
     "Aruba": "#9f86b7",
+    "Asia": "#b1955a",
     "Australia": "#5989b1",
     "Austria": "#d1d1d1",
     "Azerbaijan": "#609797",
@@ -22460,6 +22505,7 @@
     "Estonia": "#728bb9",
     "Eswatini": "#9e914f",
     "Ethiopia": "#8b9f55",
+    "Europe": "#8ea0c2",
     "FYROM Maqedonia": "#b48c61",
     "Falkland Islands": "#8b5d9e",
     "Faroe Islands": "#6783a5",
@@ -22509,6 +22555,7 @@
     "Kuwait": "#c1ab7b",
     "Kyrgyzstan": "#aa7b50",
     "Laos": "#b68b65",
+    "Latin America and the Caribbean": "#9367a5",
     "Latvia": "#a4616c",
     "Lebanon": "#cdc59c",
     "Lesotho": "#a95455",
@@ -22549,8 +22596,10 @@
     "Nicaragua": "#885181",
     "Niger": "#a99254",
     "Nigeria": "#9db687",
+    "North America": "#615188",
     "North Korea": "#8c7cad",
     "North Macedonia": "#b48c61",
+    "Oceania": "#4c9568",
     "Oman": "#938b45",
     "Ostale države": "#3d8181",
     "Pakistan": "#aacfba",
@@ -22597,6 +22646,7 @@
     "Soviet Union": "#6da2b0",
     "Spain": "#b1b45f",
     "Sri Lanka": "#91634a",
+    "Stateless": "#8e8e8e",
     "Sudan": "#ae956e",
     "Suedi": "#4e8da7",
     "Suriname": "#a986b7",
@@ -22899,6 +22949,7 @@
    },
    "family": {
     "Afghanistan": "nation",
+    "Africa": "africa",
     "Albania": "nation",
     "Algeria": "nation",
     "American Samoa": "world_other",
@@ -22909,6 +22960,7 @@
     "Argentina": "nation",
     "Armenia": "nation",
     "Aruba": "americas",
+    "Asia": "asia",
     "Australia": "nation",
     "Austria": "nation",
     "Azerbaijan": "nation",
@@ -22972,6 +23024,7 @@
     "Estonia": "nation",
     "Eswatini": "africa",
     "Ethiopia": "nation",
+    "Europe": "europe",
     "FYROM Maqedonia": "nation",
     "Falkland Islands": "americas",
     "Faroe Islands": "nation",
@@ -23021,6 +23074,7 @@
     "Kuwait": "asia",
     "Kyrgyzstan": "asia",
     "Laos": "asia",
+    "Latin America and the Caribbean": "americas",
     "Latvia": "nation",
     "Lebanon": "nation",
     "Lesotho": "africa",
@@ -23061,8 +23115,10 @@
     "Nicaragua": "americas",
     "Niger": "africa",
     "Nigeria": "nation",
+    "North America": "americas",
     "North Korea": "nation",
     "North Macedonia": "nation",
+    "Oceania": "oceania",
     "Oman": "asia",
     "Ostale države": "status_foreign",
     "Pakistan": "nation",
@@ -23109,6 +23165,7 @@
     "Soviet Union": "europe",
     "Spain": "nation",
     "Sri Lanka": "nation",
+    "Stateless": "status_other",
     "Sudan": "nation",
     "Suedi": "nation",
     "Suriname": "americas",
@@ -23154,7 +23211,9 @@
     "Zimbabwe": "africa",
     "Zvicra": "nation"
    },
-   "residual": []
+   "residual": [
+    "Uoppgitt"
+   ]
   },
   "culture__foreign_born_place_of_birth": {
    "colors": {
@@ -23301,8 +23360,8 @@
     "Europe: Southern Europe: Greece": "#76aabe",
     "Europe: Southern Europe: Italy": "#639863",
     "Europe: Southern Europe: Other Southern Europe": "#8eb7c2",
+    "Europe: Southern Europe: Portugal": "#7e84c2",
     "Europe: Southern Europe: Portugal: Azores Islands": "#9ec6ca",
-    "Europe: Southern Europe: Portugal": "#9ec6ca",
     "Europe: Southern Europe: Spain": "#b1b45f",
     "Europe: Western Europe": "#83a3bc",
     "Europe: Western Europe: Austria": "#d1d1d1",
@@ -23464,8 +23523,8 @@
     "Europe: Southern Europe: Greece": "europe",
     "Europe: Southern Europe: Italy": "europe",
     "Europe: Southern Europe: Other Southern Europe": "europe",
-    "Europe: Southern Europe: Portugal: Azores Islands": "europe",
     "Europe: Southern Europe: Portugal": "europe",
+    "Europe: Southern Europe: Portugal: Azores Islands": "europe",
     "Europe: Southern Europe: Spain": "europe",
     "Europe: Western Europe": "europe",
     "Europe: Western Europe: Austria": "europe",
@@ -23627,8 +23686,8 @@
     "Europe: Southern Europe: Greece": "nation",
     "Europe: Southern Europe: Italy": "nation",
     "Europe: Southern Europe: Other Southern Europe": "europe",
-    "Europe: Southern Europe: Portugal: Azores Islands": "europe",
     "Europe: Southern Europe: Portugal": "nation",
+    "Europe: Southern Europe: Portugal: Azores Islands": "europe",
     "Europe: Southern Europe: Spain": "nation",
     "Europe: Western Europe": "europe",
     "Europe: Western Europe: Austria": "nation",
@@ -25883,6 +25942,7 @@
     "Born in Iceland: One parent born abroad": "#adb791",
     "Eingewanderte": "#3b7e62",
     "Immigrant": "#3b7e62",
+    "Immigrants": "#3b7e62",
     "Kein Migrationshintergrund": "#b28e7f",
     "Migrationshintergrund: 1. Generation": "#3d8181",
     "Migrationshintergrund: 2. Generation": "#67a5a2",
@@ -25899,6 +25959,7 @@
     "Bevölkerung ohne Migrationshintergrund": "home",
     "Eingewanderte": "status_foreign",
     "Immigrant": "status_foreign",
+    "Immigrants": "status_foreign",
     "Kein Migrationshintergrund": "home",
     "Migrationshintergrund: 1. Generation": "status_foreign",
     "No foreign background": "home",
@@ -30234,7 +30295,7 @@
     "Other UK language: Manx Gaelic": "#873f56",
     "Other UK language: Romany English": "#ab5052",
     "Other UK language: Scots": "#d6cda8",
-    "Other UK language: Ulster Scots": "#863f41",
+    "Other UK language: Ulster Scots": "#4d798f",
     "Persian": "#3b694a",
     "Polish": "#b46080",
     "Polnisch": "#b46080",
@@ -36028,6 +36089,8 @@
     "GRÜNE": "#6c946b",
     "GS": "#49769a",
     "GSCD": "#94ca94",
+    "GSD": "#94caca",
+    "GSLP/Lib": "#b06262",
     "GV-GEZOND VERSTAND": "#80b062",
     "GaL - Gréng a Liberal Allianz": "#478e47",
     "Gabard": "#62a7b0",
@@ -42549,6 +42612,8 @@
     "GRÜNE": "party_green",
     "GS": "party_social_democracy",
     "GSCD": "party_unaligned",
+    "GSD": "party_unaligned",
+    "GSLP/Lib": "party_unaligned",
     "GV-GEZOND VERSTAND": "party_unaligned",
     "GaL - Gréng a Liberal Allianz": "party_unaligned",
     "Gabard": "party_unaligned",
@@ -50459,7 +50524,7 @@
   "new_zealand": "#4d6c9b",
   "nigeria": "#9db687",
   "north_macedonia": "#b48c61",
-  "northern_ireland": "#863f41",
+  "northern_ireland": "#4d798f",
   "norway": "#7a3e47",
   "pakistan": "#aacfba",
   "peru": "#ad686e",
@@ -50529,6 +50594,31 @@
     "#b98a1e"
    ],
    "neutral": "#dedad0"
+  },
+  "sequential": {
+   "breaks": {
+    "society__life_expectancy": [
+     70,
+     74,
+     77,
+     79,
+     81,
+     83
+    ]
+   },
+   "keys": [
+    "society__life_expectancy"
+   ],
+   "no_data": "#5d636a",
+   "ramp": [
+    "#e6e3d3",
+    "#c9d5c4",
+    "#a7c2b5",
+    "#84aba3",
+    "#62928f",
+    "#467878",
+    "#2e5d60"
+   ]
   }
  },
  "source_nations": {
