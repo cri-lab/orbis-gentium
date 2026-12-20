@@ -50807,6 +50807,118 @@
   },
   "sequential": {
    "breaks": {
+    "economy__gdp_per_capita_amd": [
+     500000,
+     1000000,
+     1500000,
+     2000000,
+     3000000,
+     4500000
+    ],
+    "economy__gdp_per_capita_bam": [
+     3000,
+     5000,
+     7500,
+     10000,
+     13000,
+     16000
+    ],
+    "economy__gdp_per_capita_byn": [
+     7500,
+     10000,
+     15000,
+     20000,
+     25000,
+     35000
+    ],
+    "economy__gdp_per_capita_byr": [
+     2000,
+     5000,
+     10000,
+     25000,
+     50000,
+     75000
+    ],
+    "economy__gdp_per_capita_dkk": [
+     200000,
+     250000,
+     300000,
+     350000,
+     400000,
+     450000
+    ],
+    "economy__gdp_per_capita_eur": [
+     5000,
+     10000,
+     20000,
+     30000,
+     40000,
+     60000
+    ],
+    "economy__gdp_per_capita_gbp": [
+     12500,
+     17500,
+     22500,
+     30000,
+     40000,
+     60000
+    ],
+    "economy__gdp_per_capita_gel": [
+     2000,
+     4000,
+     8000,
+     12000,
+     18000,
+     25000
+    ],
+    "economy__gdp_per_capita_mdl": [
+     5000,
+     10000,
+     25000,
+     50000,
+     100000,
+     200000
+    ],
+    "economy__gdp_per_capita_mkd": [
+     150000,
+     250000,
+     350000,
+     450000,
+     600000,
+     800000
+    ],
+    "economy__gdp_per_capita_pps": [
+     10000,
+     15000,
+     20000,
+     25000,
+     35000,
+     45000
+    ],
+    "economy__gdp_per_capita_uah": [
+     5000,
+     10000,
+     25000,
+     50000,
+     100000,
+     200000
+    ],
+    "economy__gdp_per_capita_usd": [
+     20000,
+     30000,
+     40000,
+     50000,
+     60000,
+     80000
+    ],
+    "economy__gdp_per_capita_usd_chained": [
+     20000,
+     30000,
+     40000,
+     50000,
+     60000,
+     80000
+    ],
     "economy__unemployment_rate": [
      3,
      4.5,
@@ -50846,6 +50958,14 @@
      100,
      250,
      1000
+    ],
+    "society__total_fertility_rate": [
+     1.1,
+     1.3,
+     1.5,
+     1.7,
+     1.9,
+     2.1
     ]
    },
    "keys": [
@@ -50853,7 +50973,22 @@
     "economy__unemployment_rate",
     "society__human_development_index",
     "society__median_age",
-    "society__population_density"
+    "society__population_density",
+    "society__total_fertility_rate",
+    "economy__gdp_per_capita_eur",
+    "economy__gdp_per_capita_pps",
+    "economy__gdp_per_capita_byr",
+    "economy__gdp_per_capita_byn",
+    "economy__gdp_per_capita_uah",
+    "economy__gdp_per_capita_dkk",
+    "economy__gdp_per_capita_mkd",
+    "economy__gdp_per_capita_bam",
+    "economy__gdp_per_capita_amd",
+    "economy__gdp_per_capita_gel",
+    "economy__gdp_per_capita_mdl",
+    "economy__gdp_per_capita_gbp",
+    "economy__gdp_per_capita_usd_chained",
+    "economy__gdp_per_capita_usd"
    ],
    "no_data": "#5d636a",
    "ramp": [
