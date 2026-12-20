@@ -50927,6 +50927,14 @@
      11,
      15
     ],
+    "politics__voter_turnout": [
+     40,
+     50,
+     60,
+     70,
+     80,
+     90
+    ],
     "society__human_development_index": [
      0.7,
      0.75,
@@ -50988,7 +50996,8 @@
     "economy__gdp_per_capita_mdl",
     "economy__gdp_per_capita_gbp",
     "economy__gdp_per_capita_usd_chained",
-    "economy__gdp_per_capita_usd"
+    "economy__gdp_per_capita_usd",
+    "politics__voter_turnout"
    ],
    "no_data": "#5d636a",
    "ramp": [
