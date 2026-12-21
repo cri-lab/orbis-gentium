@@ -50895,6 +50895,14 @@
      600000,
      800000
     ],
+    "economy__gdp_per_capita_ppp": [
+     10000,
+     20000,
+     30000,
+     45000,
+     60000,
+     80000
+    ],
     "economy__gdp_per_capita_pps": [
      10000,
      15000,
@@ -51041,6 +51049,7 @@
     ]
    },
    "keys": [
+    "economy__gdp_per_capita_ppp",
     "society__life_expectancy",
     "economy__unemployment_rate",
     "society__human_development_index",
