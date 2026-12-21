@@ -51001,6 +51001,14 @@
      45000,
      50000
     ],
+    "economy__household_income_isk": [
+     1500000,
+     2000000,
+     2500000,
+     3000000,
+     3500000,
+     4000000
+    ],
     "economy__household_income_eur": [
      5000,
      10000,
@@ -51129,6 +51137,22 @@
      40,
      45
     ],
+    "society__crude_birth_rate": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "society__crude_death_rate": [
+     8,
+     9,
+     10,
+     11,
+     12.5,
+     14
+    ],
     "economy__employment_rate_15_64": [
      50,
      58,
@@ -51235,6 +51259,8 @@
     "society__population_aged_65_plus",
     "society__population_under_15",
     "society__old_age_dependency_ratio",
+    "society__crude_birth_rate",
+    "society__crude_death_rate",
     "economy__employment_rate_15_64",
     "economy__employment_rate_20_64",
     "economy__employment_rate_15_plus",
@@ -51269,6 +51295,7 @@
     "economy__household_income_nok",
     "economy__household_income_uah",
     "economy__household_income_cad",
+    "economy__household_income_isk",
     "society__tertiary_education_isced",
     "society__tertiary_education_us_bachelor",
     "society__tertiary_education_uk_rqf4",
