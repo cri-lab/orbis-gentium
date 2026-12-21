@@ -51113,6 +51113,14 @@
      24,
      27
     ],
+    "society__population_under_15": [
+     11,
+     13,
+     15,
+     17,
+     19,
+     22
+    ],
     "economy__employment_rate_15_64": [
      50,
      58,
@@ -51209,6 +51217,7 @@
     "society__human_development_index",
     "society__median_age",
     "society__population_aged_65_plus",
+    "society__population_under_15",
     "economy__employment_rate_15_64",
     "economy__employment_rate_20_64",
     "economy__employment_rate_15_plus",
