@@ -50813,10 +50813,10 @@
     10
    ],
    "gain": [
-    "#c9c2dc",
-    "#a69bc6",
-    "#8173ad",
-    "#5d4d8f"
+    "#abd3d9",
+    "#74afb8",
+    "#3f8c96",
+    "#27676f"
    ],
    "keys": [
     "society__population_change_rate",
@@ -50824,10 +50824,10 @@
     "society__migration_change_rate"
    ],
    "loss": [
-    "#f0dba8",
-    "#e6c36e",
-    "#d6a73c",
-    "#b98a1e"
+    "#e9c4b7",
+    "#ce9a88",
+    "#ae725e",
+    "#8a4f3a"
    ],
    "neutral": "#dedad0"
   },
@@ -50839,24 +50839,72 @@
     1
    ],
    "gain": [
-    "#c9c2dc",
-    "#a69bc6",
-    "#8173ad",
-    "#5d4d8f"
+    "#abd3d9",
+    "#74afb8",
+    "#3f8c96",
+    "#27676f"
    ],
    "keys": [
     "society__population_change_percent"
    ],
    "loss": [
-    "#f0dba8",
-    "#e6c36e",
-    "#d6a73c",
-    "#b98a1e"
+    "#e9c4b7",
+    "#ce9a88",
+    "#ae725e",
+    "#8a4f3a"
    ],
    "neutral": "#dedad0"
   },
   "sequential": {
    "breaks": {
+    "economy__employment_rate_15_64": [
+     50,
+     58,
+     64,
+     69,
+     74,
+     78
+    ],
+    "economy__employment_rate_15_70": [
+     50,
+     54,
+     56,
+     58,
+     60,
+     62
+    ],
+    "economy__employment_rate_15_74": [
+     45,
+     50,
+     55,
+     60,
+     65,
+     70
+    ],
+    "economy__employment_rate_15_plus": [
+     52,
+     56,
+     59,
+     61,
+     63,
+     66
+    ],
+    "economy__employment_rate_16_plus": [
+     45,
+     52,
+     56,
+     60,
+     64,
+     68
+    ],
+    "economy__employment_rate_20_64": [
+     55,
+     63,
+     70,
+     75,
+     79,
+     82
+    ],
     "economy__gdp_per_capita_amd": [
      500000,
      1000000,
@@ -51001,14 +51049,6 @@
      45000,
      50000
     ],
-    "economy__household_income_isk": [
-     1500000,
-     2000000,
-     2500000,
-     3000000,
-     3500000,
-     4000000
-    ],
     "economy__household_income_eur": [
      5000,
      10000,
@@ -51024,6 +51064,14 @@
      20000,
      25000,
      30000
+    ],
+    "economy__household_income_isk": [
+     1500000,
+     2000000,
+     2500000,
+     3000000,
+     3500000,
+     4000000
     ],
     "economy__household_income_mdl": [
      1000,
@@ -51089,6 +51137,22 @@
      80,
      90
     ],
+    "society__crude_birth_rate": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "society__crude_death_rate": [
+     8,
+     9,
+     10,
+     11,
+     12.5,
+     14
+    ],
     "society__human_development_index": [
      0.7,
      0.75,
@@ -51113,22 +51177,6 @@
      46,
      49
     ],
-    "society__population_aged_65_plus": [
-     12,
-     15,
-     18,
-     21,
-     24,
-     27
-    ],
-    "society__population_under_15": [
-     11,
-     13,
-     15,
-     17,
-     19,
-     22
-    ],
     "society__old_age_dependency_ratio": [
      20,
      25,
@@ -51137,69 +51185,13 @@
      40,
      45
     ],
-    "society__crude_birth_rate": [
-     7,
-     8,
-     9,
-     10,
-     11,
-     12
-    ],
-    "society__crude_death_rate": [
-     8,
-     9,
-     10,
-     11,
-     12.5,
-     14
-    ],
-    "economy__employment_rate_15_64": [
-     50,
-     58,
-     64,
-     69,
-     74,
-     78
-    ],
-    "economy__employment_rate_20_64": [
-     55,
-     63,
-     70,
-     75,
-     79,
-     82
-    ],
-    "economy__employment_rate_15_plus": [
-     52,
-     56,
-     59,
-     61,
-     63,
-     66
-    ],
-    "economy__employment_rate_16_plus": [
-     45,
-     52,
-     56,
-     60,
-     64,
-     68
-    ],
-    "economy__employment_rate_15_74": [
-     45,
-     50,
-     55,
-     60,
-     65,
-     70
-    ],
-    "economy__employment_rate_15_70": [
-     50,
-     54,
-     56,
-     58,
-     60,
-     62
+    "society__population_aged_65_plus": [
+     12,
+     15,
+     18,
+     21,
+     24,
+     27
     ],
     "society__population_density": [
      10,
@@ -51208,6 +51200,14 @@
      100,
      250,
      1000
+    ],
+    "society__population_under_15": [
+     11,
+     13,
+     15,
+     17,
+     19,
+     22
     ],
     "society__tertiary_education_ca_bachelor": [
      10,
@@ -51248,6 +51248,449 @@
      1.7,
      1.9,
      2.1
+    ]
+   },
+   "key_ramps": {
+    "economy__employment_rate_15_64": [
+     "#dff0d8",
+     "#add8c2",
+     "#77bfb8",
+     "#47a4b3",
+     "#3a85a8",
+     "#446595",
+     "#524372"
+    ],
+    "economy__employment_rate_15_70": [
+     "#dff0d8",
+     "#add8c2",
+     "#77bfb8",
+     "#47a4b3",
+     "#3a85a8",
+     "#446595",
+     "#524372"
+    ],
+    "economy__employment_rate_15_74": [
+     "#dff0d8",
+     "#add8c2",
+     "#77bfb8",
+     "#47a4b3",
+     "#3a85a8",
+     "#446595",
+     "#524372"
+    ],
+    "economy__employment_rate_15_plus": [
+     "#dff0d8",
+     "#add8c2",
+     "#77bfb8",
+     "#47a4b3",
+     "#3a85a8",
+     "#446595",
+     "#524372"
+    ],
+    "economy__employment_rate_16_plus": [
+     "#dff0d8",
+     "#add8c2",
+     "#77bfb8",
+     "#47a4b3",
+     "#3a85a8",
+     "#446595",
+     "#524372"
+    ],
+    "economy__employment_rate_20_64": [
+     "#dff0d8",
+     "#add8c2",
+     "#77bfb8",
+     "#47a4b3",
+     "#3a85a8",
+     "#446595",
+     "#524372"
+    ],
+    "economy__gdp_per_capita_amd": [
+     "#f7eacc",
+     "#e1cda3",
+     "#ccb17d",
+     "#b6955c",
+     "#9f7a40",
+     "#846130",
+     "#674a29"
+    ],
+    "economy__gdp_per_capita_bam": [
+     "#f7eacc",
+     "#e1cda3",
+     "#ccb17d",
+     "#b6955c",
+     "#9f7a40",
+     "#846130",
+     "#674a29"
+    ],
+    "economy__gdp_per_capita_byn": [
+     "#f7eacc",
+     "#e1cda3",
+     "#ccb17d",
+     "#b6955c",
+     "#9f7a40",
+     "#846130",
+     "#674a29"
+    ],
+    "economy__gdp_per_capita_byr": [
+     "#f7eacc",
+     "#e1cda3",
+     "#ccb17d",
+     "#b6955c",
+     "#9f7a40",
+     "#846130",
+     "#674a29"
+    ],
+    "economy__gdp_per_capita_cad": [
+     "#f7eacc",
+     "#e1cda3",
+     "#ccb17d",
+     "#b6955c",
+     "#9f7a40",
+     "#846130",
+     "#674a29"
+    ],
+    "economy__gdp_per_capita_chf": [
+     "#f7eacc",
+     "#e1cda3",
+     "#ccb17d",
+     "#b6955c",
+     "#9f7a40",
+     "#846130",
+     "#674a29"
+    ],
+    "economy__gdp_per_capita_dkk": [
+     "#f7eacc",
+     "#e1cda3",
+     "#ccb17d",
+     "#b6955c",
+     "#9f7a40",
+     "#846130",
+     "#674a29"
+    ],
+    "economy__gdp_per_capita_eur": [
+     "#f7eacc",
+     "#e1cda3",
+     "#ccb17d",
+     "#b6955c",
+     "#9f7a40",
+     "#846130",
+     "#674a29"
+    ],
+    "economy__gdp_per_capita_gbp": [
+     "#f7eacc",
+     "#e1cda3",
+     "#ccb17d",
+     "#b6955c",
+     "#9f7a40",
+     "#846130",
+     "#674a29"
+    ],
+    "economy__gdp_per_capita_gel": [
+     "#f7eacc",
+     "#e1cda3",
+     "#ccb17d",
+     "#b6955c",
+     "#9f7a40",
+     "#846130",
+     "#674a29"
+    ],
+    "economy__gdp_per_capita_mdl": [
+     "#f7eacc",
+     "#e1cda3",
+     "#ccb17d",
+     "#b6955c",
+     "#9f7a40",
+     "#846130",
+     "#674a29"
+    ],
+    "economy__gdp_per_capita_mkd": [
+     "#f7eacc",
+     "#e1cda3",
+     "#ccb17d",
+     "#b6955c",
+     "#9f7a40",
+     "#846130",
+     "#674a29"
+    ],
+    "economy__gdp_per_capita_ppp": [
+     "#f7eacc",
+     "#e1cda3",
+     "#ccb17d",
+     "#b6955c",
+     "#9f7a40",
+     "#846130",
+     "#674a29"
+    ],
+    "economy__gdp_per_capita_pps": [
+     "#f7eacc",
+     "#e1cda3",
+     "#ccb17d",
+     "#b6955c",
+     "#9f7a40",
+     "#846130",
+     "#674a29"
+    ],
+    "economy__gdp_per_capita_uah": [
+     "#f7eacc",
+     "#e1cda3",
+     "#ccb17d",
+     "#b6955c",
+     "#9f7a40",
+     "#846130",
+     "#674a29"
+    ],
+    "economy__gdp_per_capita_usd": [
+     "#f7eacc",
+     "#e1cda3",
+     "#ccb17d",
+     "#b6955c",
+     "#9f7a40",
+     "#846130",
+     "#674a29"
+    ],
+    "economy__gdp_per_capita_usd_chained": [
+     "#f7eacc",
+     "#e1cda3",
+     "#ccb17d",
+     "#b6955c",
+     "#9f7a40",
+     "#846130",
+     "#674a29"
+    ],
+    "economy__household_income_cad": [
+     "#fbe6eb",
+     "#ecc4d2",
+     "#daa4bb",
+     "#c387a6",
+     "#a86c92",
+     "#8a547c",
+     "#6c3d67"
+    ],
+    "economy__household_income_eur": [
+     "#fbe6eb",
+     "#ecc4d2",
+     "#daa4bb",
+     "#c387a6",
+     "#a86c92",
+     "#8a547c",
+     "#6c3d67"
+    ],
+    "economy__household_income_gbp": [
+     "#fbe6eb",
+     "#ecc4d2",
+     "#daa4bb",
+     "#c387a6",
+     "#a86c92",
+     "#8a547c",
+     "#6c3d67"
+    ],
+    "economy__household_income_isk": [
+     "#fbe6eb",
+     "#ecc4d2",
+     "#daa4bb",
+     "#c387a6",
+     "#a86c92",
+     "#8a547c",
+     "#6c3d67"
+    ],
+    "economy__household_income_mdl": [
+     "#fbe6eb",
+     "#ecc4d2",
+     "#daa4bb",
+     "#c387a6",
+     "#a86c92",
+     "#8a547c",
+     "#6c3d67"
+    ],
+    "economy__household_income_nok": [
+     "#fbe6eb",
+     "#ecc4d2",
+     "#daa4bb",
+     "#c387a6",
+     "#a86c92",
+     "#8a547c",
+     "#6c3d67"
+    ],
+    "economy__household_income_pps": [
+     "#fbe6eb",
+     "#ecc4d2",
+     "#daa4bb",
+     "#c387a6",
+     "#a86c92",
+     "#8a547c",
+     "#6c3d67"
+    ],
+    "economy__household_income_uah": [
+     "#fbe6eb",
+     "#ecc4d2",
+     "#daa4bb",
+     "#c387a6",
+     "#a86c92",
+     "#8a547c",
+     "#6c3d67"
+    ],
+    "economy__household_income_usd": [
+     "#fbe6eb",
+     "#ecc4d2",
+     "#daa4bb",
+     "#c387a6",
+     "#a86c92",
+     "#8a547c",
+     "#6c3d67"
+    ],
+    "economy__household_income_usd_personal": [
+     "#fbe6eb",
+     "#ecc4d2",
+     "#daa4bb",
+     "#c387a6",
+     "#a86c92",
+     "#8a547c",
+     "#6c3d67"
+    ],
+    "economy__unemployment_rate": [
+     "#fce8d6",
+     "#eec7ad",
+     "#d9a98f",
+     "#cd886d",
+     "#b76a57",
+     "#9e4e46",
+     "#833436"
+    ],
+    "politics__voter_turnout": [
+     "#f0ebdc",
+     "#ced1ba",
+     "#a8b89d",
+     "#81a088",
+     "#5a8877",
+     "#376f69",
+     "#1f5559"
+    ],
+    "society__crude_birth_rate": [
+     "#f7ebc5",
+     "#eacf9c",
+     "#d7b48a",
+     "#cc976a",
+     "#c3784c",
+     "#b25c3e",
+     "#9d4135"
+    ],
+    "society__crude_death_rate": [
+     "#d9dde4",
+     "#b4c0d4",
+     "#91a3c2",
+     "#7187ae",
+     "#536c96",
+     "#39527a",
+     "#20395f"
+    ],
+    "society__human_development_index": [
+     "#f6ebc9",
+     "#ecc8a2",
+     "#daa790",
+     "#d2827a",
+     "#b96279",
+     "#924c7a",
+     "#603d76"
+    ],
+    "society__life_expectancy": [
+     "#efecd1",
+     "#ced2ab",
+     "#acb98a",
+     "#88a06d",
+     "#668856",
+     "#457043",
+     "#235832"
+    ],
+    "society__median_age": [
+     "#f4e6d5",
+     "#dbc7b1",
+     "#c3a88f",
+     "#aa8b70",
+     "#906e55",
+     "#76543d",
+     "#5c3a27"
+    ],
+    "society__old_age_dependency_ratio": [
+     "#dceef8",
+     "#b2d4e7",
+     "#89bad5",
+     "#63a0c1",
+     "#4086aa",
+     "#2f6c8b",
+     "#25526c"
+    ],
+    "society__population_aged_65_plus": [
+     "#d9eff5",
+     "#afd4e9",
+     "#92b7da",
+     "#7d99cb",
+     "#747bb2",
+     "#6e5d91",
+     "#64406e"
+    ],
+    "society__population_density": [
+     "#fce6e6",
+     "#f1c4c6",
+     "#e0a4a8",
+     "#ce848d",
+     "#b66874",
+     "#9a4e5d",
+     "#7f3547"
+    ],
+    "society__population_under_15": [
+     "#d7f1e3",
+     "#aed8c3",
+     "#87bfa5",
+     "#61a68a",
+     "#3e8c71",
+     "#27725b",
+     "#1e5747"
+    ],
+    "society__tertiary_education_ca_bachelor": [
+     "#f4ebd0",
+     "#cad3af",
+     "#9bbc99",
+     "#68a58c",
+     "#318b8b",
+     "#2b6e80",
+     "#265170"
+    ],
+    "society__tertiary_education_isced": [
+     "#f4ebd0",
+     "#cad3af",
+     "#9bbc99",
+     "#68a58c",
+     "#318b8b",
+     "#2b6e80",
+     "#265170"
+    ],
+    "society__tertiary_education_uk_rqf4": [
+     "#f4ebd0",
+     "#cad3af",
+     "#9bbc99",
+     "#68a58c",
+     "#318b8b",
+     "#2b6e80",
+     "#265170"
+    ],
+    "society__tertiary_education_us_bachelor": [
+     "#f4ebd0",
+     "#cad3af",
+     "#9bbc99",
+     "#68a58c",
+     "#318b8b",
+     "#2b6e80",
+     "#265170"
+    ],
+    "society__total_fertility_rate": [
+     "#f3ecc9",
+     "#dad1a2",
+     "#c2b77e",
+     "#a99d5d",
+     "#908441",
+     "#776c2a",
+     "#5f5520"
     ]
    },
    "keys": [
@@ -51301,16 +51744,7 @@
     "society__tertiary_education_uk_rqf4",
     "society__tertiary_education_ca_bachelor"
    ],
-   "no_data": "#5d636a",
-   "ramp": [
-    "#e6e3d3",
-    "#c9d5c4",
-    "#a7c2b5",
-    "#84aba3",
-    "#62928f",
-    "#467878",
-    "#2e5d60"
-   ]
+   "no_data": "#5d636a"
   }
  },
  "source_nations": {
