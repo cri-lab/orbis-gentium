@@ -858,6 +858,11 @@
    "Справедливый мир": "Spravedlivyy mir"
   }
  },
+ "belarus/undata_census1999_language_timeline": {
+  "language_at_home": {
+   "Belorussian": "Belarusian"
+  }
+ },
  "belarus/undata_census2019_citizenship": {
   "citizenship": {
    "Citizen": "Citizens of Belarus",
