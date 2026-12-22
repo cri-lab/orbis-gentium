@@ -11871,12 +11871,24 @@
  "kosovo/kqz_assembly2025_timeline": {
   "national_election": {
    "AAK - ALEANCA PËR ARDHMËRINË E KOSOVËS": "AAK",
+   "INICIATIVA E RE DEMOKRATIKE E KOSOVËS": "IRDK",
+   "Iniciativa Qytetare Për Kosovë": "IQK",
+   "JEDINSTVENA GORANSKA PARTIJA": "JGP",
    "KOALICIJA VAKAT": "VAKAT",
    "KOSOVA DEMOKRATİK TÜRK PARTİSİ - KDTP": "KDTP",
+   "Kosovaki Nevi Romani Partia": "KNRP",
    "LIDHJA DEMOKRATIKE E KOSOVËS - LDK": "LDK",
+   "Lëvizja Përparimtare e Romëve të Kosovës": "LPRK",
+   "Lëvizja VETËVENDOSJE!": "Vetëvendosje!",
    "NISMA SOCIALDEMOKRATE - NISMA": "NISMA",
+   "NOVA DEMOKRATSKA STRANKA": "NDS",
+   "PARTIA BALLI KOMBËTAR DEMOKRAT SHQIPTAR": "PBKDS",
    "PARTIA DEMOKRATIKE E KOSOVËS - PDK": "PDK",
-   "SOCIJALDEMOKRATSKA UNIJA - SDU": "SDU"
+   "PARTIA LIBERALE EGJIPTIANE": "PLE",
+   "PARTIA ROME E BASHKUAR E KOSOVËS": "PRBK",
+   "SOCIJALDEMOKRATSKA UNIJA - SDU": "SDU",
+   "SRPSKA LISTA": "Srpska lista",
+   "Za Slobodu Pravdu i Opstanak": "ZSPO"
   }
  },
  "kosovo/kqz_assembly2026": {
