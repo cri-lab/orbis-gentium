@@ -11868,6 +11868,17 @@
    "Të tjerë": "Others"
   }
  },
+ "kosovo/kqz_assembly2025_timeline": {
+  "national_election": {
+   "AAK - ALEANCA PËR ARDHMËRINË E KOSOVËS": "AAK",
+   "KOALICIJA VAKAT": "VAKAT",
+   "KOSOVA DEMOKRATİK TÜRK PARTİSİ - KDTP": "KDTP",
+   "LIDHJA DEMOKRATIKE E KOSOVËS - LDK": "LDK",
+   "NISMA SOCIALDEMOKRATE - NISMA": "NISMA",
+   "PARTIA DEMOKRATIKE E KOSOVËS - PDK": "PDK",
+   "SOCIJALDEMOKRATSKA UNIJA - SDU": "SDU"
+  }
+ },
  "kosovo/kqz_assembly2026": {
   "national_election": {
    "AAK - ALEANCA PËR ARDHMËRINË E KOSOVËS": "AAK",
