@@ -1,1 +1,1 @@
-{"v":2,"names":["Population aged 25-64 with a college, CEGEP or university certificate, diploma or degree, % (Census of Population)"],"sources":["canada/statcan_census_tertiary_education_timeline"],"rows":[[2021,0,{"n":57.5,"nl":0}]]}
+{"v":2,"names":["Population aged 25-64 with tertiary education (ISCED levels 5-8), % (Labour Force Survey, Statistics Canada table 37-10-0130)"],"sources":["canada/statcan_lfs_tertiary_education_timeline"],"rows":[[2025,0,{"n":64,"nl":0}]]}
