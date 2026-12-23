@@ -20,7 +20,7 @@
     <!-- Loading screen (user request 2026-12-14): inline so it paints before the script and the stylesheet arrive.
          The logo is the same four-colour disc as .brand-mark in src/style.css; src/splash.ts flies it to its place
          in the menu once the map is ready. -->
-    <style>#splash{z-index:100;background:#1d3f62;place-items:center;display:grid;position:fixed;inset:0}#splash .splash-logo{flex-direction:column;align-items:center;gap:22px;display:flex}#splash .splash-mark{background:radial-gradient(circle at 32% 28%,#ffffff8c,#fff0 48%),linear-gradient(90deg,#24b36b 50%,#f6b928 50%) 0 100%/100% 50% no-repeat,linear-gradient(90deg,#2f7fe8 50%,#e8453c 50%);border-radius:50%;width:96px;height:96px;animation:1.8s ease-in-out infinite splash-bob;box-shadow:0 0 0 6px #fff,0 0 40px 10px #f6b92866}#splash .splash-name{color:#f4f6f8;letter-spacing:.04em;font:500 36px/1 Inter,system-ui,sans-serif}@keyframes splash-bob{0%,to{transform:translateY(0)rotate(-6deg)scale(1)}50%{transform:translateY(-10px)rotate(6deg)scale(1.05)}}@media (prefers-reduced-motion:reduce){#splash .splash-mark{animation:none}}</style>
+    <style>#splash{z-index:100;background:#1d3f62;place-items:center;display:grid;position:fixed;inset:0}#splash .splash-logo{flex-direction:column;align-items:center;gap:22px;display:flex}#splash .splash-mark{background:radial-gradient(circle at 32% 28%,#ffffff8c,#fff0 48%),linear-gradient(90deg,#24b36b 50%,#f6b928 50%) 0 100%/100% 50% no-repeat,linear-gradient(90deg,#2f7fe8 50%,#e8453c 50%);border-radius:50%;width:96px;height:96px;animation:2.4s ease-in-out infinite splash-breathe;box-shadow:0 0 0 6px #fff,0 0 40px 10px #f6b92866}#splash .splash-name{color:#f4f6f8;letter-spacing:.04em;font:500 36px/1 Inter,system-ui,sans-serif}@keyframes splash-breathe{0%,to{transform:scale(1)}50%{transform:scale(1.035)}}#splash .splash-progress{background:#ffffff1f;border-radius:1px;width:120px;height:2px;position:relative;overflow:hidden}#splash .splash-progress:after{content:"";background:#c9a77a;border-radius:1px;width:40%;animation:1.4s cubic-bezier(.45,0,.55,1) infinite splash-run;position:absolute;top:0;bottom:0;left:0}@keyframes splash-run{0%{transform:translate(-100%)}to{transform:translate(250%)}}@media (prefers-reduced-motion:reduce){#splash .splash-mark,#splash .splash-progress:after{animation:none}#splash .splash-progress:after{opacity:.5;width:100%}}</style>
     <!-- Cloudflare Web Analytics: cookieless visit counter, loaded only on the published site. -->
     <script>
       if (location.hostname === "gentes.world") {
@@ -31,9 +31,9 @@
         document.head.append(s);
       }
     </script>
-    <script type="module" crossorigin src="/assets/main-C9KY3GeL.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/contact-CiygFHw4.js">
-    <link rel="stylesheet" crossorigin href="/assets/main-VeUMEe-e.css">
+    <script type="module" crossorigin src="/assets/main-C5aXIigd.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/contact-DdVP9DJa.js">
+    <link rel="stylesheet" crossorigin href="/assets/main-29UNL_qi.css">
     <meta name="description" content="Interactive map of official census data, region by region: country of birth, ethnicity, nationality, language, religion and elections.">
     <link rel="canonical" href="https://gentes.world/">
     <meta property="og:type" content="website">
@@ -55,7 +55,7 @@
   </head>
   <body><section class="sr-only" id="about-site"><h1>Gentes: an interactive census map of Europe, the United States and Canada</h1><p>Gentes maps official census and population register data region by region: country of birth, ethnicity, nationality, language, religion, migration, elections, parliaments and form of government. It covers every country of Europe as a continent, the United States and Canada, at country, region and municipal or county level.</p><p>A timeline goes back to 2000, so each map shows how the population of a region has changed, always with the year and the official source of each figure.</p><a href="sources.html">Sources and methodology</a></section>
     <div id="splash" role="status" aria-label="Loading Gentes">
-      <div class="splash-logo"><span class="splash-mark"></span><span class="splash-name">Gentes</span></div>
+      <div class="splash-logo"><span class="splash-mark"></span><span class="splash-name">Gentes</span><span class="splash-progress" aria-hidden="true"></span></div>
     </div>
     <div id="map"></div>
     <header id="topbar"></header>
