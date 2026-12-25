@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gentes//Election calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:National elections (Gentes)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:im-parliamentary-2026@gentes.world
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260925
+SUMMARY:Isle of Man: House of Keys
+DESCRIPTION:Official source of the date: Tynwald (Parliament of the Isle of
+  Man)\nhttps://tynwald.im/about/hok-election-2026
+URL:https://gentes.world/elections/im-parliamentary-2026/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

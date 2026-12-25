@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gentes//Election calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:National elections (Gentes)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:pm-parliamentary-2027@gentes.world
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Saint Pierre and Miquelon: Territorial Council\, first round
+DESCRIPTION:Official source of the date: Journal officiel de la République
+  française\nhttps://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054930486
+URL:https://gentes.world/elections/pm-parliamentary-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pm-parliamentary-2027-round-2@gentes.world
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Saint Pierre and Miquelon: Territorial Council\, second round
+DESCRIPTION:Second round\, only if it is needed.\nOfficial source of the da
+ te: Journal officiel de la République française\nhttps://www.legifrance.
+ gouv.fr/jorf/id/JORFTEXT000054930486
+URL:https://gentes.world/elections/pm-parliamentary-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

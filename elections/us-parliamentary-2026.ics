@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gentes//Election calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:National elections (Gentes)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:us-parliamentary-2026@gentes.world
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:United States: House of Representatives
+DESCRIPTION:Official source of the date: Federal Election Commission\nhttps
+ ://www.fec.gov/help-candidates-and-committees/dates-and-deadlines/2026-rep
+ orting-dates/congressional-pre-election-reporting-dates-2026/
+URL:https://gentes.world/elections/us-parliamentary-2026/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

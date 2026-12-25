@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gentes//Election calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:National elections (Gentes)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:fi-parliamentary-2027@gentes.world
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Finland: Parliamentary election
+DESCRIPTION:Official source of the date: Ministry of Justice of Finland (va
+ alit.fi)\nhttps://vaalit.fi/en/frontpage
+URL:https://gentes.world/elections/fi-parliamentary-2027/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

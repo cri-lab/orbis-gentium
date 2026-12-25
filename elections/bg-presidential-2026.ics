@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gentes//Election calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:National elections (Gentes)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bg-presidential-2026@gentes.world
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:Bulgaria: Presidential election\, first round
+DESCRIPTION:Official source of the date: Central Election Commission of Bul
+ garia\nhttps://www.cik.bg/bg/decisions/30/2026-08-13
+URL:https://gentes.world/elections/bg-presidential-2026/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bg-presidential-2026-round-2@gentes.world
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Bulgaria: Presidential election\, second round
+DESCRIPTION:Official source of the date: Central Election Commission of Bul
+ garia\nhttps://www.cik.bg/bg/decisions/30/2026-08-13
+URL:https://gentes.world/elections/bg-presidential-2026/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

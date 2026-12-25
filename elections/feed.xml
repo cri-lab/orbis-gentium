@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <id>https://gentes.world/elections/feed.xml</id>
+  <title>National elections (Gentes)</title>
+  <link rel="self" type="application/atom+xml" href="https://gentes.world/elections/feed.xml"/>
+  <link rel="alternate" type="text/html" href="https://gentes.world/#elections=calendar"/>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <author><name>Gentes</name></author>
+  <entry>
+    <id>https://gentes.world/elections/se-parliamentary-2026/</id>
+    <title>Sweden: Parliamentary election, Sunday, 13 September 2026</title>
+    <link href="https://gentes.world/elections/se-parliamentary-2026/"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <category term="parliamentary"/>
+    <summary>Parliamentary election. Sunday, 13 September 2026. Date set by law. Official source of the date: Swedish Election Authority (Valmyndigheten), https://www.val.se/download/18.7faaad3f1a0b0c300e4282/1789822515986/beslutsprotokoll-resultat-riksdagen-2026.pdf</summary>
+  </entry>
+  <entry>
+    <id>https://gentes.world/elections/ru-parliamentary-2026/</id>
+    <title>Russia: Parliamentary election, Sunday, 20 September 2026</title>
+    <link href="https://gentes.world/elections/ru-parliamentary-2026/"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <category term="parliamentary"/>
+    <summary>Parliamentary election. Sunday, 20 September 2026. Officially called. Official source of the date: President of Russia (kremlin.ru), http://www.kremlin.ru/acts/news/80036</summary>
+  </entry>
+  <entry>
+    <id>https://gentes.world/elections/im-parliamentary-2026/</id>
+    <title>Isle of Man: House of Keys, Thursday, 24 September 2026</title>
+    <link href="https://gentes.world/elections/im-parliamentary-2026/"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <category term="parliamentary"/>
+    <summary>House of Keys. Thursday, 24 September 2026. Officially called. Official source of the date: Tynwald (Parliament of the Isle of Man), https://tynwald.im/about/hok-election-2026</summary>
+  </entry>
+  <entry>
+    <id>https://gentes.world/elections/lv-parliamentary-2026/</id>
+    <title>Latvia: Parliamentary election, Saturday, 3 October 2026</title>
+    <link href="https://gentes.world/elections/lv-parliamentary-2026/"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <category term="parliamentary"/>
+    <summary>Parliamentary election. Saturday, 3 October 2026. Officially called. Official source of the date: Central Election Commission of Latvia (likumi.lv), https://likumi.lv/ta/id/371708</summary>
+  </entry>
+  <entry>
+    <id>https://gentes.world/elections/ba-general-2026/</id>
+    <title>Bosnia and Herzegovina: General election, Sunday, 4 October 2026</title>
+    <link href="https://gentes.world/elections/ba-general-2026/"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <category term="general"/>
+    <summary>General election. Sunday, 4 October 2026. Officially called. Official source of the date: Central Election Commission of Bosnia and Herzegovina, https://www.izbori.ba/Documents/OI2026/decision_on_calling_and_holding_the_2026_General_Elections.pdf</summary>
+  </entry>
+  <entry>
+    <id>https://gentes.world/elections/bg-presidential-2026/</id>
+    <title>Bulgaria: Presidential election, Sunday, 25 October 2026; Sunday, 1 November 2026</title>
+    <link href="https://gentes.world/elections/bg-presidential-2026/"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <category term="presidential"/>
+    <summary>Presidential election. Sunday, 25 October 2026; Sunday, 1 November 2026. Officially called. Official source of the date: Central Election Commission of Bulgaria, https://www.cik.bg/bg/decisions/30/2026-08-13</summary>
+  </entry>
+  <entry>
+    <id>https://gentes.world/elections/rs-parliamentary-2026/</id>
+    <title>Serbia: Parliamentary election, Sunday, 25 October 2026</title>
+    <link href="https://gentes.world/elections/rs-parliamentary-2026/"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <category term="parliamentary"/>
+    <summary>Parliamentary election. Sunday, 25 October 2026. Officially called. Official source of the date: Government of the Republic of Serbia, https://www.srbija.gov.rs/vest/1010433/potvrdjeni-konacni-rezultati-izbora-za-narodne-poslanike.php</summary>
+  </entry>
+  <entry>
+    <id>https://gentes.world/elections/us-parliamentary-2026/</id>
+    <title>United States: House of Representatives, Tuesday, 3 November 2026</title>
+    <link href="https://gentes.world/elections/us-parliamentary-2026/"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <category term="parliamentary"/>
+    <summary>House of Representatives. Tuesday, 3 November 2026. Date set by law. Official source of the date: Federal Election Commission, https://www.fec.gov/help-candidates-and-committees/dates-and-deadlines/2026-reporting-dates/congressional-pre-election-reporting-dates-2026/</summary>
+  </entry>
+  <entry>
+    <id>https://gentes.world/elections/es-parliamentary-2026/</id>
+    <title>Spain: Parliamentary election, Sunday, 29 November 2026</title>
+    <link href="https://gentes.world/elections/es-parliamentary-2026/"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <category term="parliamentary"/>
+    <summary>Parliamentary election. Sunday, 29 November 2026. Officially called. Official source of the date: Boletín Oficial del Estado, https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-20742</summary>
+  </entry>
+  <entry>
+    <id>https://gentes.world/elections/rs-presidential-2026/</id>
+    <title>Serbia: Presidential election, Sunday, 27 December 2026</title>
+    <link href="https://gentes.world/elections/rs-presidential-2026/"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <category term="presidential"/>
+    <summary>Presidential election. Sunday, 27 December 2026. Officially called. Official source of the date: Government of the Republic of Serbia, https://www.srbija.gov.rs/vest/1012374</summary>
+  </entry>
+  <entry>
+    <id>https://gentes.world/elections/ee-parliamentary-2027/</id>
+    <title>Estonia: Parliamentary election, Sunday, 7 March 2027</title>
+    <link href="https://gentes.world/elections/ee-parliamentary-2027/"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <category term="parliamentary"/>
+    <summary>Parliamentary election. Sunday, 7 March 2027. Date set by law. Official source of the date: National Electoral Committee and State Electoral Office of Estonia, https://www.valimised.ee/en/riigikogu-elections-2027</summary>
+  </entry>
+  <entry>
+    <id>https://gentes.world/elections/pm-parliamentary-2027/</id>
+    <title>Saint Pierre and Miquelon: Territorial Council, Sunday, 14 March 2027; Sunday, 21 March 2027</title>
+    <link href="https://gentes.world/elections/pm-parliamentary-2027/"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <category term="parliamentary"/>
+    <summary>Territorial Council. Sunday, 14 March 2027; Sunday, 21 March 2027. Officially called. Official source of the date: Journal officiel de la République française, https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054930486</summary>
+  </entry>
+  <entry>
+    <id>https://gentes.world/elections/fi-parliamentary-2027/</id>
+    <title>Finland: Parliamentary election, Sunday, 18 April 2027</title>
+    <link href="https://gentes.world/elections/fi-parliamentary-2027/"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <category term="parliamentary"/>
+    <summary>Parliamentary election. Sunday, 18 April 2027. Date set by law. Official source of the date: Ministry of Justice of Finland (vaalit.fi), https://vaalit.fi/en/frontpage</summary>
+  </entry>
+  <entry>
+    <id>https://gentes.world/elections/fr-presidential-2027/</id>
+    <title>France: Presidential election, Sunday, 18 April 2027; Sunday, 2 May 2027</title>
+    <link href="https://gentes.world/elections/fr-presidential-2027/"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <category term="presidential"/>
+    <summary>Presidential election. Sunday, 18 April 2027; Sunday, 2 May 2027. Announced by the government; the formal decree is still to come. Official source of the date: Government of France (info.gouv.fr), https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles</summary>
+  </entry>
+  <entry>
+    <id>https://gentes.world/elections/ch-parliamentary-2027/</id>
+    <title>Switzerland: Parliamentary election, Sunday, 24 October 2027</title>
+    <link href="https://gentes.world/elections/ch-parliamentary-2027/"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <category term="parliamentary"/>
+    <summary>Parliamentary election. Sunday, 24 October 2027. Date set by law. Official source of the date: Swiss Federal Chancellery (ch.ch), https://www.ch.ch/en/elections2027/election-calendar/</summary>
+  </entry>
+</feed>

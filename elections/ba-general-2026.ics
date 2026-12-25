@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gentes//Election calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:National elections (Gentes)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ba-general-2026@gentes.world
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:Bosnia and Herzegovina: General election
+DESCRIPTION:Official source of the date: Central Election Commission of Bos
+ nia and Herzegovina\nhttps://www.izbori.ba/Documents/OI2026/decision_on_ca
+ lling_and_holding_the_2026_General_Elections.pdf
+URL:https://gentes.world/elections/ba-general-2026/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
