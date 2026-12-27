@@ -1,0 +1,1 @@
+export{t as default}from"./territory_notes-BQToWx-C.js";
