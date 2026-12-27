@@ -1,0 +1,1 @@
+function e(e,t){let n=e,r=n._takeStyleSnapshot;if(!r)return;let i=t;n._takeStyleSnapshot=()=>{let t=r.call(e);return i=t.style??i,{...t,style:i}}}export{e as t};
