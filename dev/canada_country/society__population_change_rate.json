@@ -1,1 +1,1 @@
-{"v":2,"names":["Taux d'accroissement (pour 1 000)"],"sources":["canada/isq_population_change_timeline"],"rows":[[2025,0,{"r":-2.5,"rl":0}]]}
+{"v":2,"names":["Population change over the year to 1 July, per 1,000 inhabitants (computed from the population estimates)"],"sources":["canada/statcan_population_change_timeline"],"rows":[[2026,0,{"r":4.5,"rl":0,"rf":"cd"}]]}
