@@ -4,15 +4,23 @@
   <title>National elections (Gentes)</title>
   <link rel="self" type="application/atom+xml" href="https://gentes.world/elections/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://gentes.world/#elections=calendar"/>
-  <updated>2026-12-27T00:00:00Z</updated>
+  <updated>2026-12-29T00:00:00Z</updated>
   <author><name>Gentes</name></author>
   <entry>
     <id>https://gentes.world/elections/rs-presidential-2026/</id>
     <title>Serbia: Presidential election, Sunday, 27 December 2026</title>
     <link href="https://gentes.world/elections/rs-presidential-2026/"/>
-    <updated>2026-12-27T00:00:00Z</updated>
+    <updated>2026-12-29T00:00:00Z</updated>
     <category term="presidential"/>
     <summary>Presidential election. Sunday, 27 December 2026. Officially called. Official source of the date: Government of the Republic of Serbia, https://www.srbija.gov.rs/vest/1012374</summary>
+  </entry>
+  <entry>
+    <id>https://gentes.world/elections/fi-parliamentary-2027/</id>
+    <title>Finland: Parliamentary election, Sunday, 18 April 2027</title>
+    <link href="https://gentes.world/elections/fi-parliamentary-2027/"/>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <category term="parliamentary"/>
+    <summary>Parliamentary election. Sunday, 18 April 2027. Date set by law. Official source of the date: Ministry of Justice of Finland (vaalit.fi), https://vaalit.fi/en/frontpage</summary>
   </entry>
   <entry>
     <id>https://gentes.world/elections/pm-parliamentary-2027/</id>
@@ -21,14 +29,6 @@
     <updated>2026-12-27T00:00:00Z</updated>
     <category term="parliamentary"/>
     <summary>Territorial Council. Sunday, 14 March 2027; Sunday, 21 March 2027. Officially called. Official source of the date: Journal officiel de la République française, https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054930486</summary>
-  </entry>
-  <entry>
-    <id>https://gentes.world/elections/fi-parliamentary-2027/</id>
-    <title>Finland: Parliamentary election, Sunday, 18 April 2027</title>
-    <link href="https://gentes.world/elections/fi-parliamentary-2027/"/>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="parliamentary"/>
-    <summary>Parliamentary election. Sunday, 18 April 2027. Date set by law. Official source of the date: Ministry of Justice of Finland (vaalit.fi), https://vaalit.fi/en/frontpage</summary>
   </entry>
   <entry>
     <id>https://gentes.world/elections/fr-presidential-2027/</id>
