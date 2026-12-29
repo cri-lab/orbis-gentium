@@ -1,0 +1,1 @@
+export{r as strong}from"./look-colour-llD6hJmj.js";
