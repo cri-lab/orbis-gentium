@@ -1,0 +1,1 @@
+export{n as electionPagePath,r as electionPageTexts}from"./election-pages-2L4-N2iM.js";
