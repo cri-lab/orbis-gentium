@@ -8,26 +8,26 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:fr-presidential-2027@gentes.world
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20270418
-DTEND;VALUE=DATE:20270419
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
 SUMMARY:France: Presidential election\, first round
-DESCRIPTION:Official source of the date: Government of France (info.gouv.fr
- )\nhttps://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-e
- t-informations-cles
+DESCRIPTION:Official source of the date: Presidency of the French Republic 
+ (elysee.fr)\nhttps://www.elysee.fr/emmanuel-macron/2026/12/23/communique-d
+ e-presse-1
 URL:https://gentes.world/elections/fr-presidential-2027/
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fr-presidential-2027-round-2@gentes.world
-DTSTAMP:20261227T000000Z
-DTSTART;VALUE=DATE:20270502
-DTEND;VALUE=DATE:20270503
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
 SUMMARY:France: Presidential election\, second round
 DESCRIPTION:Second round\, only if it is needed.\nOfficial source of the da
- te: Government of France (info.gouv.fr)\nhttps://www.info.gouv.fr/actualit
- e/presidentielle-2027-date-a-retenir-et-informations-cles
+ te: Presidency of the French Republic (elysee.fr)\nhttps://www.elysee.fr/e
+ mmanuel-macron/2026/12/23/communique-de-presse-1
 URL:https://gentes.world/elections/fr-presidential-2027/
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
